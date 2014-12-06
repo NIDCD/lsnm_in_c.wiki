@@ -34,32 +34,32 @@ own makefile.
                 subdir: /visualization (not shown in figure below)
                 Contains matlab scripts for visualizing output data.
 
-        dir:  /inputs
-        file types: *.inp, *.rs*
-        *.inp files are the actual inputs to the model.  They specify which
-        nodes in the inputs regions (MGNs and GMGN) are turned on.  *.rs files
-        are the sequence files...i.e. the order in which inputs occur,
-        switching from high to low attention, resets, etc.
+* dir:  /inputs
+      file types: *.inp, *.rs*
+      *.inp files are the actual inputs to the model.  They specify which
+      nodes in the inputs regions (MGNs and GMGN) are turned on.  *.rs files
+      are the sequence files...i.e. the order in which inputs occur,
+      switching from high to low attention, resets, etc.
 
-        dir:  /sfiles
-        file types:  *.s
-        *.s files are sort of like inputs.  They are responsible for switching
-        between high and low attention and resetting the system.
+* dir:  /sfiles
+      file types:  *.s
+      *.s files are sort of like inputs.  They are responsible for switching
+      between high and low attention and resetting the system.
 
-        dir:  /weights
-        file types:  *.ws
+* dir:  /weights
+      file types:  *.ws
 
-                subdir:  /cross
-               *.ws files are "weight" files that specify the connections
-                between regions.  This directory contains the *.ws file for 
-                EVERY possible left-right and right-left connection.  Note
-                that not every one is used in every run....the ones used
-                are chosen at random by the simulation unless it is set that
-                all are used.  These *.ws files can be regenerated using
-                the crossws_au program.
+subdir:  /cross
+       *.ws files are "weight" files that specify the connections
+       between regions.  This directory contains the *.ws file for 
+       EVERY possible left-right and right-left connection.  Note
+       that not every one is used in every run....the ones used
+       are chosen at random by the simulation unless it is set that
+       all are used.  These *.ws files can be regenerated using
+       the crossws_au program.
 
-                subdir:  /left, /right
-                Contains the *.ws files for that hemisphere's within-
-                hemisphere connection made, both excitatory and inhibitory.
+subdir:  /left, /right
+       Contains the *.ws files for that hemisphere's within-
+       hemisphere connection made, both excitatory and inhibitory.
 
 ![LSNM Directory Structure](https://github.com/NIDCD/lsnm/blob/master/documents/LSNM_Directory_Structure.jpg)
