@@ -4,4 +4,4 @@ The LSNM repository contains a set of programs written in C++ and Matlab to simu
 
 In addition to the code described above, there were other branches of the code made over the years, such as the simulations of Transcranial Magnetic Stimulation (TMS) around 2001 (see [Husain et al, 2002] (http://www.ncbi.nlm.nih.gov/pubmed/11771974)),  the simulation of perceptual grouping around 2002 (see [Husain et al, 2005] (http://www.ncbi.nlm.nih.gov/pubmed/16197683)), the simulations of long-duration auditory stimuli around 2003 (see [Ulloa et al, 2008] (http://www.ncbi.nlm.nih.gov/pubmed/19132798)), and the simulation of a decision-making module around 2004 (see [Wen et al, 2008] (http://www.ncbi.nlm.nih.gov/pubmed/18496711)).
 
-![LSNM Timeline Figure](https://github.com/NIDCD/lsnm.git/documents/LSNM_Timeline.jpg)
+![LSNM Timeline Figure](https://github.com/NIDCD/lsnm/blob/master/documents/LSNM_Timeline.jpg)
