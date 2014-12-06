@@ -1,23 +1,23 @@
 The directory structure of the LSNM software is shown below. The box labeled **$LSNM** corresponds to the root directory where the software is located. Please see [[Setting the path for LSNM]] for a description of how to define the unix environment variable **$LSNM**. The **batch files**, which are in charge of executing simulations across different subjects, scans, trials, and attention levels, are located at the **$LSNM** directory level. Also cointaned at the **$LSNM** directory level are the ***.s** files that are used as the input timeline for the simulation. Additionnaly, the **$LSNM** directory level contains the output subdirectory (specified in **code/mkbatch*.in**) of the batchfiles. The **bin** directory contains all the executable files, which have been compiled using the C code contained in the directory **code**. The **code** directory contains C++ programs that generate the batch files cointaned at the **$LSNM** level, as well as ***.in** files that in in turn cointan input variables to make the batch files. The **code** directory also contains the **netgen** and **sim** directories, which contain the connection weight generation code and simulation execution code, respectively. The **netgen** and **sim** directories also contain the makefiles needed to compile the source code contained in them. The subdirectory **inputs** cointains ***.inp** and ***.rsb** files. ***.inp** files cointan input stimuli and ***.rsb** files contain a sequence of events in one trial. The subdirectory **sfiles** contains files that alter attention levels and that reset the system. Finally, the subdirectory **weights** contains the connection weights among the brain regions modeled.
 
-dir:  /bin
+* dir:  /bin
       file types:  Contains all of the executable programs.  When a program 
       from the /code directory is compiled, it is placed in the /bin directory.  
        If you are setting up the simulation for the first time, this directory should 
        be empty. For simulations after the first one, unless a change is made to 
        the C code, these files will not be altered.
 
-dir:  /code
+* dir:  /code
        file types:  *.cc and corresponding *.in files, makefile
        Contains all of the C code for the simulation, including batch jobs.  
         Most of the *.cc files have a *.in file that goes along with them
         and specifies several parameters that can be altered from sim to sim.
 
-                subdir:  /netgen
-                file types:  *.cc, *.h, *.o, makefile
-                Contains the code for the network generator that creates all
-                of the region-region connections within a hemisphere.  Has its
-                own makefile.
+subdir:  /netgen
+file types:  *.cc, *.h, *.o, makefile
+Contains the code for the network generator that creates all
+of the region-region connections within a hemisphere.  Has its
+own makefile.
 
                 subdir:  /sim
                 file types:  *.cc, *.h, *.o, makefile
