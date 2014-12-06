@@ -62,4 +62,4 @@ The directory structure of the LSNM software is shown below. The box labeled ''$
 >>                Contains the *.ws files for that hemisphere's within-
 >>                hemisphere connection made, both excitatory and inhibitory.
 
-https://github.com/NIDCD/lsnm/blob/master/documents/LSNM_Directory_Structure.jpg
+![LSNM Directory Structure](https://github.com/NIDCD/lsnm/blob/master/documents/LSNM_Directory_Structure.jpg)
