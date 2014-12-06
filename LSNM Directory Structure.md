@@ -13,7 +13,7 @@ The directory structure of the LSNM software is shown below. The box labeled **$
         Most of the *.cc files have a *.in file that goes along with them
         and specifies several parameters that can be altered from sim to sim.
 
-** subdir:  /netgen
+  * subdir:  /netgen
        file types:  *.cc, *.h, *.o, makefile
        Contains the code for the network generator that creates all
        of the region-region connections within a hemisphere.  Has its
