@@ -70,51 +70,51 @@ The structure of a module in the network (Pointer values are located at the righ
 
  The pointer values that make up this structure are as follows:
  
-* Sfs: Points to a file
+* __Sfs: Points to a file
 
-* Wtfs: Points to a weight file
+* __Wtfs: Points to a weight file
 
-* Params: LrnParams
+* __Params: LrnParams
 
-* Vars
+* __Vars
 
-* InitSet
+* __InitSet
 
-* OutputRule
+* __OutputRule
 
-* InputRule]
+* __InputRule
 
-* ActRule
+* __ActRule
 
-* Update
+* __Update
 
-* LearnRule
+* __LearnRule
 
-* Node: Points to the first of the actual nodes of the current structure
+* __Node: Points to the first of the actual nodes of the current structure
 
 The non-pointer values that make up this structure are as follows:
 
-* SetName: Character string containing structure name
+* __SetName: Character string containing structure name
 
-* SetIndex
+* __SetIndex
 
-* WriteOut: How frequently the state of the structure is written to an output file
+* __WriteOut: How frequently the state of the structure is written to an output file
 
-* WriteWts: How frequently the weights of the structure is written to an output file
+* __WriteWts: How frequently the weights of the structure is written to an output file
 
-* Topology: Network topology
+* __Topology: Network topology
 
-* Xdim: Number of elements along the x axis of matrix
+* __Xdim: Number of elements along the x axis of matrix
 
-* YDim: Number of elements along the y axis of matrix
+* __YDim: Number of elements along the y axis of matrix
 
-* NSetParams
+* __NSetParams
 
-* NLrnParams
+* __NLrnParams
 
-* NSetVars
+* __NSetVars
 
-* N_Nodes: Number of nodes in this structure
+* __N_Nodes: Number of nodes in this structure
 
 Every node of the structure described above is a structure of the type NodeStruct.
 
@@ -126,43 +126,43 @@ The figure below illustrates the structure of a node in each module of the netwo
 
 The pointer values that make up this structure are as follows: 
 
-* InputPtr
+* __InputPtr
 
-* AltInputPtr
+* __AltInputPtr
 
-* InWt: Points to a weight class
+* __InWt: Points to a weight class
 
-* OutWt
+* __OutWt
 
-* AltWt
+* __AltWt
 
 The non-pointer values that make up this structure are as follows:
 
-* Index: Index of the current node 
+* __Index: Index of the current node 
 
-* Act
+* __Act
 
-* OldAct
+* __OldAct
 
-* MaxAct
+* __MaxAct
 
-* SumAct
+* __SumAct
 
-* SumInput
+* __SumInput
 
-* SumExInput
+* __SumExInput
 
-* SumInhInput
+* __SumInhInput
 
-* SumWeight
+* __SumWeight
 
-* Receptor
+* __Receptor
 
-* Phase
+* __Phase
 
-* Output
+* __Output
 
-* Input
+* __Input
 
 The structure of each of the weights interconnecting the modules of the network (Pointer values are located at the right and non-pointer values are located at the left.) is illustrated below:
 
@@ -170,14 +170,14 @@ The structure of each of the weights interconnecting the modules of the network 
 
 The pointer values that make up this structure are as follows:
 
-* Set
-* DestNode
+* __Set
+* __DestNode
 
 The non-pointer values that make up this structure are as follows:
 
-* LearnOn
-* Value
-* WtVar
+* __LearnOn
+* __Value
+* __WtVar
 
 # How to define a network
  
@@ -193,16 +193,16 @@ the auditory model (taken from auseq.s, a script file for the sequences memory m
       Node Activation { ALL 0.01 }
     }
 
-The command ''set'' creates a new structure called ''MGNs'', consisting of 81 nodes, and initializes all of the structures' elements to zero. The instruction ''Write 5'' indicates that the state of each of the 81 nodes will be recorded in an output file every 5 iterations. The instruction ''Topology: Rect(1,81)'' sets the topology of the network to a vector of one column by 81 rows.
+The command __set creates a new structure called __MGNs, consisting of 81 nodes, and initializes all of the structures' elements to zero. The instruction __Write 5 indicates that the state of each of the 81 nodes will be recorded in an output file every 5 iterations. The instruction __Topology: Rect(1,81) sets the topology of the network to a vector of one column by 81 rows.
 
-The following example illustrates how to use the commands \#INCLUDE and RUN (taken from {\em auseq.rs}, a script file for the sequences memory model):
+The following example illustrates how to use the commands \#INCLUDE and RUN (taken from __auseq.rs, a script file for the sequences memory model):
 
     #include noinp_au.inp
     Run 200 		% <----------- 1000 ms
 
 
 The following example shows the first few lines of a network
-connection specifications (taken from ''mgnsea1d.w'', a file containing connection weights between MGN and the excitatory part of down-selective Ai of the
+connection specifications (taken from __mgnsea1d.w, a file containing connection weights between MGN and the excitatory part of down-selective Ai of the
 sequences memory model):
 
     Connect(mgns, ea1d)  {
@@ -210,15 +210,15 @@ sequences memory model):
         ([ 1,81]  0.047928)     ([ 1, 1]  0.099059)     |              | 
     }
 
-This example file of specification of connection weights was generated by the command ''netgen''. The command ''netgen'' takes a ''*.ws'' file and generates the connection code. The original file of corresponding to the connections above is ''mgnsea1d.ws'', which contains the following lines:
+This example file of specification of connection weights was generated by the command __netgen. The command __netgen takes a __*.ws file and generates the connection code. The original file of corresponding to the connections above is __mgnsea1d.ws, which contains the following lines:
 
     mgns ea1d SV I(1 81) O(1 81) F(1 3) 0 0.0 Offset: 0 0
     0.05:0.003 0.10:0.002 0.00:0.002
 
 Note: strict observation of syntax in these files is important since a simple syntax mistake can make the weight generation process to reverberate indefinitely.
 
-The first two strings in this file, ''mgns'' and ''ea1d'', represent the two modules between which the weights are being defined, that is, MGN and Ai excitatory down-selective module. ''S'' indicates that the fanout weights will be specified in the current weights file. Other options are ''R'' and ''A''. The R
-option allows to specify that random weights will be generated. The A option allows to specify that absolute weights positions will be used. The symbol ''V'' after the ''S'' indicates a verbose output.  
+The first two strings in this file, __mgns and __ea1d, represent the two modules between which the weights are being defined, that is, MGN and Ai excitatory down-selective module. __S indicates that the fanout weights will be specified in the current weights file. Other options are __R and __A. The R
+option allows to specify that random weights will be generated. The A option allows to specify that absolute weights positions will be used. The symbol __V after the __S indicates a verbose output.  
 
-The expressions ''I(1 81)'', ''O(1 81)'', and ''F(1 3)'' specify the input set size, output set size, and fanout size, respectively. The three groups of number in the second row of the weights file indicates each of the weights used for each of the connections. In the above example, a fanout size of 1 to 3 was specified, which means that each unit of MGNs will be connected to 3 units in EAid. The connections from the MGN module will made from the current unit to the corresponding unit in the EAid module and to the 2 nearest neighbors of that unit. The weights of those connections are the numbers in the second row of the file. Accordingly, ''0.05:0.003'' specifies that the first of those weights will equal $0.05 \pm 0.003$. The second weight, $0.10:0.002$, represents a connection weight of $0.10 \pm 0.002$. The third weight,
-''0.00:0.002'', represents connection weights of ''0.00 to 0.002''. The small variations around the specified weight values are made by addition of bounded random noise.
+The expressions __I(1 81), __O(1 81), and __F(1 3) specify the input set size, output set size, and fanout size, respectively. The three groups of number in the second row of the weights file indicates each of the weights used for each of the connections. In the above example, a fanout size of 1 to 3 was specified, which means that each unit of MGNs will be connected to 3 units in EAid. The connections from the MGN module will made from the current unit to the corresponding unit in the EAid module and to the 2 nearest neighbors of that unit. The weights of those connections are the numbers in the second row of the file. Accordingly, __0.05:0.003 specifies that the first of those weights will equal 0.05 +- 0.003. The second weight, 0.10:0.002, represents a connection weight of 0.10 +- 0.002. The third weight,
+0.00:0.002, represents connection weights of 0.00 to 0.002. The small variations around the specified weight values are made by addition of bounded random noise.
