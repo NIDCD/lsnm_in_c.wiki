@@ -3,3 +3,4 @@
 3. [[Setting the path for LSNM]]
 4. [[Anatomy of a simulated trial]]
 5. [[Basic simulation commands]]
+6. [[Netgen code files]]
