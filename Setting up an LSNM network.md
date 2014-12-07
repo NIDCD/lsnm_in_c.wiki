@@ -1,6 +1,6 @@
-!!DEFINITION OF A NETWORK
+# DEFINITION OF A NETWORK
 
-!!!COMMANDS
+## COMMANDS
 
 The following commands are available to design experimental trials:
 
@@ -13,7 +13,7 @@ The following commands are available to design experimental trials:
 ;CONNECT
 :Connects one module to the other by using the specified pattern of connections.
 
-!!!!OBJECT PROPERTIES FOR THE COMMAND "SET"
+### OBJECT PROPERTIES FOR THE COMMAND "SET"
 
 ;ACTRULE (ActRule) 
 :Possible values are: Clamp, clamp activations to set values; SigAct, non-differential style sigmoid rule in which a new activation is just a sigmoid of the difference between input and threshold; DiffSig, differential equation-style sigmoid activation which adds sigmoid of the input-threshold difference to old activation and subtracts from it the product of decay and old activation; Lin, linear activation rule, Noise, noisy clamp; Sigm, sigmoidal activation; Shift, shifting activation rule which shifts the clamped activation by dx every delta iterations (useful for learning invariance of position of an object). 
@@ -54,20 +54,20 @@ The following commands are available to design experimental trials:
 ;WRITEWEIGHTS (WW)
 :Set weight writeout output to every i iterations
 
-!!!!OBJECT PROPERTIES FOR THE COMMAND """"#INCLUDE""""
+### OBJECT PROPERTIES FOR THE COMMAND """"#INCLUDE""""
 
 The only parameter here is the name of the file.
 
  
-!!!!OBJECT PROPERTIES FOR THE COMMAND """"RUN""""
+### OBJECT PROPERTIES FOR THE COMMAND """"RUN""""
  
 The only parameter here is the number of iterations.
 
-!!!!OBJECT PROPERTES FOR THE COMMAND """"CONNECT""""
+### OBJECT PROPERTES FOR THE COMMAND """"CONNECT""""
 
 ;FROM (From)
 
-!!!DATA STRUCTURES
+## DATA STRUCTURES
 
 The global data structure used in the programming of LSNM is
 illustrated below: 
@@ -170,7 +170,7 @@ The non-pointer values that make up this structure are as follows:
 ;Value
 ;WtVar
 
-!!!HOW TO DEFINE A NETWORK
+# HOW TO DEFINE A NETWORK
  
 The following example illustrates the use of the command SET. In this
 example, the MGN module was defined for
