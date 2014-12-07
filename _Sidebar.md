@@ -5,4 +5,4 @@
 5. [[Basic simulation commands]]
 6. [[Netgen code files]]
 7. [[Sim code files]]
-8. [[How to define an LSNM network]]
+8. [[Setting up an LSNM network]]
