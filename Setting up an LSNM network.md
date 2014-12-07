@@ -11,44 +11,31 @@ The following commands are available to design experimental trials:
 
 ### Object properties for the command **SET**
 
-;ACTRULE (ActRule) 
-:Possible values are: Clamp, clamp activations to set values; SigAct, non-differential style sigmoid rule in which a new activation is just a sigmoid of the difference between input and threshold; DiffSig, differential equation-style sigmoid activation which adds sigmoid of the input-threshold difference to old activation and subtracts from it the product of decay and old activation; Lin, linear activation rule, Noise, noisy clamp; Sigm, sigmoidal activation; Shift, shifting activation rule which shifts the clamped activation by dx every delta iterations (useful for learning invariance of position of an object). 
+* ACTRULE (ActRule): Possible values are: **Clamp**, clamp activations to set values; **SigAct**, non-differential style sigmoid rule in which a new activation is just a sigmoid of the difference between input and threshold; **DiffSig**, differential equation-style sigmoid activation which adds sigmoid of the input-threshold difference to old activation and subtracts from it the product of decay and old activation; **Lin**, linear activation rule; **Noise**, noisy clamp; **Sigm**, sigmoidal activation; **Shift**, shifting activation rule which shifts the clamped activation by dx every delta iterations (useful for learning invariance of position of an object). 
 
-;INPUTRULE
-:In case of input rules. Not implemented.
+* INPUTRULE: In case of input rules. Not implemented.
 
-;LEARNRULE (LearnRule) 
-:Possible values are: Off, no learning; Aff, afferent hebbian; Eff, efferent hebbian.
+* LEARNRULE (LearnRule): Possible values are: **Off**, no learning; **Aff**, afferent hebbian; **Eff**, efferent hebbian.
 
-;OUTPUTRULE (OutputRule)
-:Possible values are: C; SumOut.
+* OUTPUTRULE (OutputRule): Possible values are: **C**; **SumOut**.
 
-;NODEACT (Node Activation)
-:Initialize activation values. Possible values: ALL, all nodes; 
+* NODEACT (Node Activation): Initialize activation values. Possible values: **ALL**, all nodes; 
   
-;BINACT
-:Initial activation values, set by input matrix
+* BINACT: Initial activation values, set by input matrix
   
-;PHASE
-:Initial phase values. Possible values: ALL.
+* PHASE: Initial phase values. Possible values: **ALL**.
   
-;PARAMETER (Parameters)
-:Set parameter values. Possible values: ALL.
+* PARAMETER (Parameters): Set parameter values. Possible values: **ALL**.
   
-;LEARNPARAM
-:Learning rule parameter values. Possible values: ALL, learn all parameters.
+* LEARNPARAM: Learning rule parameter values. Possible values: **ALL**, learn all parameters.
   
-;SHIFT
-:Explicitly shift activations
+* SHIFT: Explicitly shift activations
   
-;TOPOLOGY (Topology)
-:Specifies the network topology. Possible values: LINEAR, linear topology; RECT, rectangular topology. 
+* TOPOLOGY (Topology): Specifies the network topology. Possible values: **LINEAR**, linear topology; **RECT**, rectangular topology. 
   
-;WRITEOUT (Write)
-:Set file output to every i iterations.
+* WRITEOUT (Write): Set file output to every i iterations.
   
-;WRITEWEIGHTS (WW)
-:Set weight writeout output to every i iterations
+* WRITEWEIGHTS (WW): Set weight writeout output to every i iterations
 
 ### OBJECT PROPERTIES FOR THE COMMAND """"#INCLUDE""""
 
