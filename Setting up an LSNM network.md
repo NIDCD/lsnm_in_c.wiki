@@ -6,7 +6,7 @@ The following commands are available to design experimental trials:
 
 * SET: Creates a new network module.
 
-* #INCLUDE: Reads specifications from external file.
+* \#INCLUDE: Reads specifications from external file.
 
 * RUN: Runs simulation for specific number of iterations. 
 
