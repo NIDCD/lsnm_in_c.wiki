@@ -6,3 +6,4 @@
 6. [[Netgen code files]]
 7. [[Sim code files]]
 8. [[Setting up an LSNM network]]
+9. [[Simulating a single trial]]
