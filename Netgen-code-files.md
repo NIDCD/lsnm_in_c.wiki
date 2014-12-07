@@ -1,4 +1,4 @@
-Programs used by netgen are in C++, and they are:
+Programs used by **netgen** are in C++, and they are:
 * unixmain.cc: Main netgen interface
 * generate.cc :Generates the network
 
