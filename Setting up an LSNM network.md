@@ -1,19 +1,15 @@
-# DEFINITION OF A NETWORK
+# Definition of a network
 
-## COMMANDS
+## Commands
 
 The following commands are available to design experimental trials:
 
-;SET
-:Creates a new network module.
-;"""#INCLUDE"""
-:Reads specifications from external file.
-;RUN
-:Runs simulation for specific number of iterations. 
-;CONNECT
-:Connects one module to the other by using the specified pattern of connections.
+* SET: Creates a new network module.
+* #INCLUDE: Reads specifications from external file.
+* RUN: Runs simulation for specific number of iterations. 
+* CONNECT: Connects one module to the other by using the specified pattern of connections.
 
-### OBJECT PROPERTIES FOR THE COMMAND "SET"
+### Object properties for the command **SET**
 
 ;ACTRULE (ActRule) 
 :Possible values are: Clamp, clamp activations to set values; SigAct, non-differential style sigmoid rule in which a new activation is just a sigmoid of the difference between input and threshold; DiffSig, differential equation-style sigmoid activation which adds sigmoid of the input-threshold difference to old activation and subtracts from it the product of decay and old activation; Lin, linear activation rule, Noise, noisy clamp; Sigm, sigmoidal activation; Shift, shifting activation rule which shifts the clamped activation by dx every delta iterations (useful for learning invariance of position of an object). 
