@@ -40,20 +40,20 @@ The following commands are available to design experimental trials:
   
 * WRITEWEIGHTS (WW): Set weight writeout output to every i iterations
 
-### OBJECT PROPERTIES FOR THE COMMAND \#INCLUDE
+### Object properties for the command \#INCLUDE
 
 The only parameter here is the name of the file.
 
  
-### OBJECT PROPERTIES FOR THE COMMAND RUN
+### Object properties for the command RUN
  
 The only parameter here is the number of iterations.
 
-### OBJECT PROPERTES FOR THE COMMAND CONNECT
+### Object properties for the command CONNECT
 
 * FROM (From)
 
-## DATA STRUCTURES
+## Data structures
 
 The global data structure used in the programming of LSNM is
 illustrated below: 
@@ -70,42 +70,51 @@ The structure of a module in the network (Pointer values are located at the righ
 
  The pointer values that make up this structure are as follows:
  
-;Sfs
-:Points to a file
-;Wtfs
-:Points to a weight file
-;Params
-:LrnParams
-;Vars
-;InitSet
-;OutputRule
-;InputRule]
-;ActRule
-;Update
-;LearnRule
-;Node
-:Points to the first of the actual nodes of the current structure
+* Sfs: Points to a file
+
+* Wtfs: Points to a weight file
+
+* Params: LrnParams
+
+* Vars
+
+* InitSet
+
+* OutputRule
+
+* InputRule]
+
+* ActRule
+
+* Update
+
+* LearnRule
+
+* Node: Points to the first of the actual nodes of the current structure
 
 The non-pointer values that make up this structure are as follows:
 
-;SetName
-:Character string containing structure name
-;SetIndex
-;WriteOut
-:How frequently the state of the structure is written to an output file
-;WriteWts
-:How frequently the weights of the structure is written to an output file
-;Topology
-:Network topology
-;XDim
-:Number of elements along the x axis of matrix
-;YDim
-:Number of elements along the y axis of matrix
-;NSetParams
-;NLrnParams
-;NSetVars
-;N_Nodes 
-:Number of nodes in this structure
+* SetName: Character string containing structure name
+
+* SetIndex
+
+* WriteOut: How frequently the state of the structure is written to an output file
+
+* WriteWts: How frequently the weights of the structure is written to an output file
+
+* Topology: Network topology
+
+* Xdim: Number of elements along the x axis of matrix
+
+* YDim: Number of elements along the y axis of matrix
+
+* NSetParams
+
+* NLrnParams
+
+* NSetVars
+
+* N_Nodes: Number of nodes in this structure
 
 Every node of the structure described above is a structure of the type NodeStruct.
 
@@ -117,29 +126,43 @@ The figure below illustrates the structure of a node in each module of the netwo
 
 The pointer values that make up this structure are as follows: 
 
-;InputPtr
-;AltInputPtr
-;InWt 
-:Points to a weight class
-;OutWt
-;AltWt
+* InputPtr
+
+* AltInputPtr
+
+* InWt: Points to a weight class
+
+* OutWt
+
+* AltWt
 
 The non-pointer values that make up this structure are as follows:
 
-;Index
-:Index of the current node 
-;Act
-;OldAct
-;MaxAct
-;SumAct
-;SumInput
-;SumExInput
-;SumInhInput
-;SumWeight
-;Receptor
-;Phase
-;Output
-;Input
+* Index: Index of the current node 
+
+* Act
+
+* OldAct
+
+* MaxAct
+
+* SumAct
+
+* SumInput
+
+* SumExInput
+
+* SumInhInput
+
+* SumWeight
+
+* Receptor
+
+* Phase
+
+* Output
+
+* Input
 
 The structure of each of the weights interconnecting the modules of the network (Pointer values are located at the right and non-pointer values are located at the left.) is illustrated below:
 
@@ -147,16 +170,16 @@ The structure of each of the weights interconnecting the modules of the network 
 
 The pointer values that make up this structure are as follows:
 
-;Set
-;DestNode
+* Set
+* DestNode
 
 The non-pointer values that make up this structure are as follows:
 
-;LearnOn
-;Value
-;WtVar
+* LearnOn
+* Value
+* WtVar
 
-# HOW TO DEFINE A NETWORK
+# How to define a network
  
 The following example illustrates the use of the command SET. In this
 example, the MGN module was defined for
