@@ -1,2 +1,2 @@
-1. [Introduction](#Home)
+1. [Home](#Introduction)
 2. [LSNM Directory Structure](#LSNM Directory Structure)
