@@ -1,5 +1,5 @@
 1. [[Introduction|Home]]
-2. [[LSNM Directory Structure]]
+2. [[LSNM directory structure]]
 3. [[Setting the path for LSNM]]
 4. [[Anatomy of a simulated trial]]
 5. [[Basic simulation commands]]
