@@ -70,7 +70,7 @@ The structure of a module in the network (Pointer values are located at the righ
 
  The pointer values that make up this structure are as follows:
  
-* **Sfs: Points to a file
+* ****Sfs: Points to a file
 
 * __Wtfs: Points to a weight file
 
