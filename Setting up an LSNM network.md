@@ -193,7 +193,7 @@ the auditory model (taken from auseq.s, a script file for the sequences memory m
       Node Activation { ALL 0.01 }
     }
 
-The command _set_ creates a new structure called __MGNs, consisting of 81 nodes, and initializes all of the structures' elements to zero. The instruction _Write 5_ indicates that the state of each of the 81 nodes will be recorded in an output file every 5 iterations. The instruction _Topology: Rect(1,81)_ sets the topology of the network to a vector of one column by 81 rows.
+The command _set_ creates a new structure called _MGNs_, consisting of 81 nodes, and initializes all of the structures' elements to zero. The instruction _Write 5_ indicates that the state of each of the 81 nodes will be recorded in an output file every 5 iterations. The instruction _Topology: Rect(1,81)_ sets the topology of the network to a vector of one column by 81 rows.
 
 The following example illustrates how to use the commands \#INCLUDE and RUN (taken from _auseq.rs_, a script file for the sequences memory model):
 
