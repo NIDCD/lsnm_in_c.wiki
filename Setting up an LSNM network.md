@@ -40,18 +40,18 @@ The following commands are available to design experimental trials:
   
 * WRITEWEIGHTS (WW): Set weight writeout output to every i iterations
 
-### OBJECT PROPERTIES FOR THE COMMAND """"#INCLUDE""""
+### OBJECT PROPERTIES FOR THE COMMAND \#INCLUDE
 
 The only parameter here is the name of the file.
 
  
-### OBJECT PROPERTIES FOR THE COMMAND """"RUN""""
+### OBJECT PROPERTIES FOR THE COMMAND RUN
  
 The only parameter here is the number of iterations.
 
-### OBJECT PROPERTES FOR THE COMMAND """"CONNECT""""
+### OBJECT PROPERTES FOR THE COMMAND CONNECT
 
-;FROM (From)
+* FROM (From)
 
 ## DATA STRUCTURES
 
