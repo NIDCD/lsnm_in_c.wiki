@@ -105,14 +105,14 @@ added to you matlab path (or copy them over to your directory and add that
 path).  Note that each of these programs only work on the files in the
 current directory.
 
-        * loadmovieB -- creates a movie of the output.  Left hemisphere
+  * loadmovieB -- creates a movie of the output.  Left hemisphere
         regions are on the top row, right on the bottom.  The order in both
         from left to right is:  LGN, V1, V4, IT, FS, D1, D2, FR
 
         
-        * plotvisual -- plots the electrical activity for the right hemisphere.
+  * plotvisual -- plots the electrical activity for the right hemisphere.
         pre-IT units are on figure 1, IT-PFC are on figure 2.
 
-        * plotvis_rl -- plots the homologous left and right hemisphere regions on
+  * plotvis_rl -- plots the homologous left and right hemisphere regions on
         top of each other on the same plot to represent a combined hemisphere.
         Used with mkbatchrlc.cc
