@@ -26,6 +26,6 @@ Please note that there will be a directory called "lsnm" downloaded locally so a
 You have to use "pull-then-push" approach, which means you have to pull changes from the repository in order to merge them with you local changes and then push the changes back to the repository (don't forget to commit your local changes first!):
 
     $ git pull origin master
-    $ git push remote master
+    $ git push origin master
 
 
