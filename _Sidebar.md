@@ -18,4 +18,6 @@
 
 11. [[Example: Extended auditory model]]
 
+12. [[How to execute a visual simulation]]
+
 25. [[Tutorial]]
