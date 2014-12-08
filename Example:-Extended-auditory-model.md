@@ -37,7 +37,7 @@ for each of the _*.ws_ files. The shell script _mkweights_ can be used to execut
 
 The original _*.ws_ files are named in the following way:
 
-!!New brain regions
+### New brain regions
 
 A gating mechanism was added, by adding the following structure in the file _auseq.s_:
 
@@ -58,7 +58,7 @@ This gating mechanism was connected to the FS module in PFC, by adding a weights
 Similar entries were created for the gating signals of the other two elements of the buffer. 
 
 
-!!Input files
+### Input files
 
 ;auseq.s             
 :Contains all the necessary information to execute an experimental trial
@@ -75,7 +75,7 @@ Similar entries were created for the gating signals of the other two elements of
 ;resetall_au.inp
 :Useful to reset all the nodes
 
-!!Output files}
+### Output files}
 
 ;au*.out
 :General output of the simulation 
