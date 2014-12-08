@@ -9,11 +9,17 @@ they exist in your /bin.
 * in _/code_ type the following:
 
     $ make altgenw
+
     $ make altgenw_L
+
     $ make crossws
+
     $ make crosswt_i
+
     $ make genw
+
     $ make mkattn
+
     $ make mkinput
 
 * in _/code/netgen_:
