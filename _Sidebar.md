@@ -7,3 +7,4 @@
 7. [[Sim code files]]
 8. [[Setting up an LSNM network]]
 9. [[Simulating a single trial]]
+10. [[Example: Extended auditory model]]
