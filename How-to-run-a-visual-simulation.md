@@ -6,7 +6,7 @@ Written by Brent Warner, Summer 2003
 Each batch job runs a number of the same programs which must be made so that
 they exist in your /bin. 
 
-* in /code:
+* in _/code_:
 
     $ make altgenw
     $ make altgenw_L
@@ -16,12 +16,12 @@ they exist in your /bin.
     $ make mkattn
     $ make mkinput
 
-* in /code/netgen:
+* in _/code/netgen_:
 
     $ make netgenC
     $ make netgenC_L
 
-* in /code/sim:
+* in _/code/sim_:
 
     $ make sim1
 
@@ -68,7 +68,7 @@ want.
 
 ### How to actually run a simulation (using mkbatchb_au as an example)
 
-Go the the /code directory and use the following command sequence.
+Go the the _/code_ directory and use the following command sequence.
 
     $ make mkbatchb        -- makes the executable in the /bin
     $ cd ..
@@ -86,9 +86,9 @@ that is done.  Thus, the output files are split up trial-by-trial.  Since it
 is useful to see all of the trials at once when analyzing the data, there is a
 program that combines them called ''mkcatout.cc''
 
-* mkcatout is run similarly to the batch jobs.  Go to its *.in file, change
+* mkcatout is run similarly to the batch jobs.  Go to its _*.in_ file, change
 the necessary parameters outlined there (make sure the output directory is set)
-and use the following sequence of commands while in ''/code''.
+and use the following sequence of commands while in _/code_:
 
     $ make mkcatout
     $ ../bin/mkcatout
