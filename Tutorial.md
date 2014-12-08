@@ -3,4 +3,11 @@ You can download the repository by clicking on the button ***Download ZIP** on t
 ### How to clone the LSNM repository using linux git
 
 
+### How to inporate changes you made locally to the LSNM github repository
+
+You have to use "pull-then-push" approach, which means yuo have to pull changes from the repository in order to merge them with you local changes and then push the changes back to the repository:
+
+    $ git pull origin master
+    $ git push remote master
+
 
