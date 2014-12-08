@@ -68,7 +68,7 @@ want.
 
 ### How to actually run a simulation (using mkbatchb_au as an example)
 
-go the the /code directory and use the following command sequence.
+Go the the /code directory and use the following command sequence.
 
     $ make mkbatchb        -- makes the executable in the /bin
     $ cd ..
