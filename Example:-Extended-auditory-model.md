@@ -1,6 +1,6 @@
 The diagram of the auditory working memory model before modifications is shown below:
 
-[img[model.jpg]]
+![Extended auditory model](https://github.com/NIDCD/lsnm/blob/master/documents/model.jpg)
 
 For simplicity, only main connections are depicted. Each module is composed of both an excitatory and an inhibitory submodules. This network was extended in order to perform pattern recognition of long sequences of tonal patterns. The extended network includes three modules for each prefrontal module in the old network. That is,
 the modules FS$_a$ and FS$_b$ were added to FS, D1$_a$ and D1$_b$ were added to D1, D2$_a$ and D2$_b$ were added to D2, and FR$_a$ and FR$_b$
