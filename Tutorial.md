@@ -2,6 +2,11 @@ You can download the repository by clicking on the button ***Download ZIP** on t
 
 ### How to clone the LSNM repository using linux git
 
+The following command downloads a ccopy of the LSNM repository to your local system (a.k.a "cloning a repository":
+
+    $ git clone https://github.com/NIDCD/lsnm.git
+
+Please note that there will be a directory called "lsnm" downloaded locally so any other directory named "lsnm" might be overwritten!
 
 ### How to inporate changes you made locally to the LSNM github repository
 
