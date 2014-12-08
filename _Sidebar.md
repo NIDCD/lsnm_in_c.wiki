@@ -1,23 +1,19 @@
 1. [[Introduction|Home]]
 
-2. Setting up the system
+3. [[LSNM directory structure]]
 
-2.1 [[LSNM directory structure]]
+4. [[Setting the path for LSNM]]
 
-2.2 [[Setting the path for LSNM]]
+5. [[Anatomy of a simulated trial]]
 
-3. Basics of single trials
+6. [[Basic simulation commands]]
 
-3.1. [[Anatomy of a simulated trial]]
+7. [[Netgen code files]]
 
-3.2. [[Basic simulation commands]]
+8. [[Sim code files]]
 
-3.3. [[Netgen code files]]
+9. [[Setting up an LSNM network]]
 
-3.4. [[Sim code files]]
+10. [[Simulating a single trial]]
 
-3.5. [[Setting up an LSNM network]]
-
-3.6. [[Simulating a single trial]]
-
-3.7. [[Example: Extended auditory model]]
+11. [[Example: Extended auditory model]]
