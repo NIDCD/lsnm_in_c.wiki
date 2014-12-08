@@ -22,16 +22,16 @@ they exist in your /bin.
 
     $ make mkinput
 
-* in _/code/netgen_:
+* in the directory _code/netgen_, type the following:
 
     $ make netgenC
     $ make netgenC_L
 
-* in _/code/sim_:
+* in the directory _code/sim_, type the following:
 
     $ make sim1
 
-Note that there are other programs (*.cc files) that exist in these
+Note that there are other programs (_*.cc_ files) that exist in these
 directories.  These are others will be made when they are necessary.
 
 ### Running a simulation
