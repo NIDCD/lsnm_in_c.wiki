@@ -16,6 +16,6 @@
 
 10. [[Simulating a single trial]]
 
-25. [[Tutorial]]
-
 11. [[Example: Extended auditory model]]
+
+25. [[Tutorial]]
