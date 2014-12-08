@@ -60,48 +60,33 @@ Similar entries were created for the gating signals of the other two elements of
 
 ### Input files
 
-;auseq.s             
-:Contains all the necessary information to execute an experimental trial
-;ausimweightlist.txt
-:Description of connections among regions
-;auseq.rs
-:Timeline of events in an exp. trial
-;noinp_au.inp
-:Useful for a no input stream
-;pethiattn.s 
-:Something related to attention
-;auseq.inp
-:Contains the time-varying input for a sound sequence
-;resetall_au.inp
-:Useful to reset all the nodes
+* auseq.s: Contains all the necessary information to execute an experimental trial
 
-### Output files}
+* ausimweightlist.txt: Description of connections among regions
 
-;au*.out
-:General output of the simulation 
-;debug.txt  
-:Usually empty                    
-;mgns.out
-:MGN units                        
-;ea1u.out
-:Ai up-selective units            
-;ea1d.out  
-:Ai down-selective units          
-;ea2u.out 
-:Aii up-selective units           
-;ea2c.out  
-:Aii contour-selective units      
-;ea2d.out  
-:Aii down-selective units         
-;estg.out  
-:STG units                        
-;efd1.out  
-:D1 units                         
-;efd2.out 
-:D2 units                        
-;exfr.out 
-:R units                          
-;exfs.out 
-:C units                          
-;spec_pet.m  
-:MatLab specification of PET      
+* auseq.rs: Timeline of events in an exp. trial
+
+* noinp_au.inp: Useful for a no input stream
+
+* pethiattn.s: Something related to attention
+
+* auseq.inp: Contains the time-varying input for a sound sequence
+
+* resetall_au.inp: Useful to reset all the nodes
+
+### Output files
+
+* au*.out: General output of the simulation 
+* debug.txt: Usually empty                    
+* mgns.out: MGN units                        
+* ea1u.out: Ai up-selective units            
+* ea1d.out: Ai down-selective units          
+* ea2u.out: Aii up-selective units           
+* ea2c.out: Aii contour-selective units      
+* ea2d.out: Aii down-selective units         
+* estg.out: STG units                        
+* efd1.out: D1 units                         
+* efd2.out: D2 units                        
+* exfr.out: R units                          
+* exfs.out: C units                          
+* spec_pet.m: MatLab specification of PET      
