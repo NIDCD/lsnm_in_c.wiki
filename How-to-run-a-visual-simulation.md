@@ -7,6 +7,7 @@ Each batch job runs a number of the same programs which must be made so that
 they exist in your /bin. 
 
 * in /code:
+
     $ make altgenw
     $ make altgenw_L
     $ make crossws
