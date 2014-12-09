@@ -80,14 +80,10 @@ specified in line 1 of the corresponding *.in file.
 
 ### Some other useful programs
 
-* C PROGRAMS:
 The ''mkbatchb'' and ''mkbatchrlc'' versions have a sequence file for each trial
-that is done.  Thus, the output files are split up trial-by-trial.  Since it
+that is done. Thus, the output files are split up trial-by-trial.  Since it
 is useful to see all of the trials at once when analyzing the data, there is a
-program that combines them called ''mkcatout.cc''
-
-* mkcatout is run similarly to the batch jobs.  Go to its _*.in_ file, change
-the necessary parameters outlined there (make sure the output directory is set)
+program that combines them called ''mkcatout.cc''. mkcatout is run similarly to the batch jobs.  Go to its _*.in_ file, change the necessary parameters outlined there (make sure the output directory is set)
 and use the following sequence of commands while in _/code_:
 
     $ make mkcatout
