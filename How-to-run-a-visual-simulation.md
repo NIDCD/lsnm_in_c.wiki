@@ -16,12 +16,12 @@ In the directory _code_, type the following:
     $ make mkattn
     $ make mkinput
 
-* in the directory _code/netgen_, type the following:
+In the directory _code/netgen_, type the following:
 
     $ make netgenC
     $ make netgenC_L
 
-* in the directory _code/sim_, type the following:
+In the directory _code/sim_, type the following:
 
     $ make sim1
 
