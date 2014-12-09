@@ -6,15 +6,15 @@ Written by Brent Warner, Summer 2003
 Each batch job runs a number of the same programs which must be made so that
 they exist in your /bin. 
 
-* in the directory _code_, type the following:
+In the directory _code_, type the following:
 
-   `$ make altgenw
+    $ make altgenw
     $ make altgenw_L
     $ make crossws
     $ make crosswt_i
     $ make genw
     $ make mkattn
-    $ make mkinput`
+    $ make mkinput
 
 * in the directory _code/netgen_, type the following:
 
