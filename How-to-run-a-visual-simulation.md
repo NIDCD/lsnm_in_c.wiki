@@ -8,19 +8,13 @@ they exist in your /bin.
 
 * in the directory _code_, type the following:
 
-   `$ make altgenw`
-
+   `$ make altgenw
     $ make altgenw_L
-
     $ make crossws
-
     $ make crosswt_i
-
     $ make genw
-
     $ make mkattn
-
-    $ make mkinput
+    $ make mkinput`
 
 * in the directory _code/netgen_, type the following:
 
