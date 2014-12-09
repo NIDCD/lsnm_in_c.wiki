@@ -8,7 +8,7 @@ they exist in your /bin.
 
 * in the directory _code_, type the following:
 
-`$ make altgenw`
+   `$ make altgenw`
 
     $ make altgenw_L
 
