@@ -4,7 +4,7 @@ Written by Brent Warner, Summer 2003
 ### Making the necessary programs
 
 Each batch job runs a number of the same programs which must be made so that
-they exist in your /bin. 
+they exist in your _bin_ directory. 
 
 In the directory _code_, type the following:
 
@@ -70,16 +70,17 @@ want.
 
 Go the the _/code_ directory and use the following command sequence.
 
-    $ make mkbatchb        -- makes the executable in the /bin
+    $ make mkbatchb        # makes the executable in the /bin
     $ cd ..
-    $ ./bin/mkbatchb      -- runs the executable to produce the batchfile,
-    $ ./batchb              -- runs the batch
+    $ ./bin/mkbatchb       # runs the executable to produce the batchfile,
+    $ ./batchb             # runs the batch
 
 All of the output files from the batch will be placed in the directory
-specified in line 1 of the corresponding *.in file.
+specified in line 1 of the corresponding _*.in_ file.
 
 ### Some other useful programs
 
+* C++ Programs
 The ''mkbatchb'' and ''mkbatchrlc'' versions have a sequence file for each trial
 that is done. Thus, the output files are split up trial-by-trial.  Since it
 is useful to see all of the trials at once when analyzing the data, there is a
@@ -95,7 +96,7 @@ take quite awhile.  It traverses all of the output directories, unzips the
 files, concatenates them for a subject/attn level, places the new files in the
 attention level directory (/b30 for example), and then rezips everything.
 
-* MATLAB PROGRAMS:
+* Matlab programs:
 There are several useful matlab programs for visualizing output. Make sure this is
 added to you matlab path (or copy them over to your directory and add that
 path).  Note that each of these programs only work on the files in the
