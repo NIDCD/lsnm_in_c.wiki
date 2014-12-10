@@ -87,7 +87,7 @@ is useful to see all of the trials at once when analyzing the data, there is a
 program that combines them called _mkcatout_au.cc_. _mkcatout_au_ is run similarly 
 to the batch jobs.  Go to its _*.in_ file, change the necessary parameters outlined 
 there (make sure the output directory is set)
-and use the following sequence of commands while in the directory _code_.
+and use the following sequence of commands while in the directory _code_:
 
     $ make mkcatout_au
     $ ../bin/mkcatout_au
