@@ -1,4 +1,4 @@
-LSNM uses a Version Control System called ''git'' to keep track of documents and programs contained in the LSNM system. ''git'' is a standard open-source version control system (VCS) that is incluided with the basic linux distribution. It can be used on the command line or by using two GUIs: ''gitk'' and ''git gui'' (see below for a description and an example screenshot from gitk).
+The LSNM central repository is located in GitHub (https://github.com/NIDCD/lsnm). It can be accessed using the command line "git" distribution, or using a Mac Github app. If you prefer you can also use a GUI interface of _git_ called _gitk_ and git _gui_. The description below refers only to the command line "git" on Linux.
 
 The following basic commands are useful to keep track of changes to the LSNM software: 
 
