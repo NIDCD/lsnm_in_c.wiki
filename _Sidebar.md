@@ -23,5 +23,3 @@
 13. [[How to run an auditory batch simulation]]
 
 14. [[Git (version control system)]]
-
-25. [[Tutorial]]
