@@ -1,11 +1,10 @@
-The LSNM central repository is located in GitHub (https://github.com/NIDCD/lsnm). It can be accessed using the command line "git" distribution, or using a Mac Github app. If you prefer you can also use a GUI interface of _git_ called _gitk_ and git _gui_. The description below refers only to the command line "git" on Linux.
+The LSNM central repository is located in GitHub (https://github.com/NIDCD/lsnm). It can be accessed using the command line "git" distribution, or using a Mac Github app (downloadable from https://mac.github.com) or a Windows GitHub application (downloadable from https://windows.github.com). If you prefer you can also use a GUI interface of _git_ called _gitk_ and git _gui_. The description below refers only to the command line "git" on Linux.
 
 The following basic commands are useful to keep track of changes to the LSNM software: 
 
 To show the status of changes to the code:
 
     $ git status 
-
 
 To commit a file that has been modified or recently created (it skips the 'staging' area):
 
