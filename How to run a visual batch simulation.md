@@ -81,6 +81,7 @@ specified in line 1 of the corresponding _*.in_ file.
 ### Some other useful programs
 
 * C++ Programs
+
 The ''mkbatchb'' and ''mkbatchrlc'' versions have a sequence file for each trial
 that is done. Thus, the output files are split up trial-by-trial.  Since it
 is useful to see all of the trials at once when analyzing the data, there is a
@@ -97,6 +98,7 @@ files, concatenates them for a subject/attn level, places the new files in the
 attention level directory (/b30 for example), and then rezips everything.
 
 * Matlab programs:
+
 There are several useful matlab programs for visualizing output. Make sure this is
 added to you matlab path (or copy them over to your directory and add that
 path).  Note that each of these programs only work on the files in the
@@ -105,7 +107,6 @@ current directory.
   * loadmovieB -- creates a movie of the output.  Left hemisphere
         regions are on the top row, right on the bottom.  The order in both
         from left to right is:  LGN, V1, V4, IT, FS, D1, D2, FR
-
         
   * plotvisual -- plots the electrical activity for the right hemisphere.
         pre-IT units are on figure 1, IT-PFC are on figure 2.
