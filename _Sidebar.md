@@ -18,6 +18,8 @@
 
 11. [[Example: Extended auditory model]]
 
-12. [[How to run a visual simulation]]
+12. [[How to run a visual batch simulation]]
+
+13. [[How to run an auditory batch simulation]]
 
 25. [[Tutorial]]
