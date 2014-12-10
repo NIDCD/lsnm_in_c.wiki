@@ -98,14 +98,6 @@ The following basic commands are useful to keep track of changes to the LSNM sof
 
     $ git clone --bare LSNM LSNM.git
 
-### How to copy a git repository to a server (shared folder in Helix, for example):
-
-    $ scp -r LSNM.git user@helix.nih.gov:/home/horwitzb/bhguest/sgihome
-
-### How other users can clone down the git repository found in the server so they can work on the code locally:
-
-    $ git clone user@helix.nih.gov:/home/horwitzb/bhguest/sgihome/LSNM.git
-
 ### How to push changes to the repository on the server:
 
     $ git push origin master
