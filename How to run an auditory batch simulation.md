@@ -104,19 +104,18 @@ added to you matlab path (or copy them over to your directory and add that
 path).  Note that each of these programs only work on the files in the
 current directory.
 
-    * loadmovieB_au -- creates a movie of the output.  Left hemisphere
+  * loadmovieB_au -- creates a movie of the output.  Left hemisphere
         regions are on the top row, right on the bottom.  The order in both
         from left to right is:  MGN, A1, A2, STG, FS, D1, D2, FR
 
-        
-    * plotauditory -- plots the electrical activity for the right hemisphere.
+  * plotauditory -- plots the electrical activity for the right hemisphere.
         pre-STG units are on figure 1, STG-PFC are on figure 2.
 
-    * plot_audleft -- same as above but left hemisphere.
+  * plot_audleft -- same as above but left hemisphere.
 
-    * plotaud_rl -- plots the homologous left and right hemisphere regions on
+  * plotaud_rl -- plots the homologous left and right hemisphere regions on
         top of each other on the same plot to represent a combined hemisphere.
         Used with mkbatchrlc_au.cc
 
-    * maketopo -- useful when you would like to see the shape of your inputs.
+  * maketopo -- useful when you would like to see the shape of your inputs.
         Run this and then plot mgns or gmgn.
