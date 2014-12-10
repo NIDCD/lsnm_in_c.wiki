@@ -6,11 +6,11 @@ The LSNM central repository is located at GitHub (https://github.com/NIDCD/lsnm)
 
 If you preferred, it is also possible to use the linux GUI interface of _git_ called _gitk_ and git _gui_. The description below refers only to the github access through the command "git" on Linux.
 
-The LSNM repository can be downloaded by either clicking on the button ***Download ZIP** on the right sidebar of the github page or by "cloning" the repository using you local version of git or github. If you download the ZIP file, you will have an isolated copy of the software and any changes you make to it will not be incorporating into the repository. On the other hand, if you clone the repository you will be able to "push" changes or updates back to the repository.
+The LSNM repository can be downloaded by either clicking on the button **Download ZIP** on the right sidebar of the github page or by "cloning" the repository using you local version of git or github. If you download the ZIP file, you will have an isolated copy of the software and any changes you make to it will not be incorporating into the repository. On the other hand, if you clone the repository you will be able to "push" changes or updates back to the repository.
 
 ### How to grab a copy of the LSNM repository using linux git
 
-The following command downloads a ccopy of the LSNM repository to your local system (a.k.a "cloning a repository"):
+The following command downloads a copy of the LSNM repository to your local system (a.k.a "cloning a repository"):
 
     $ git clone https://github.com/NIDCD/lsnm.git
 
@@ -20,6 +20,10 @@ Please note that there will be a directory called "lsnm" downloaded locally so a
 
     $ cd lsnm
     $ git fetch origin
+
+where _origin_ has been defined as:
+
+    $ git remote add origin git@github.com:NIDCD/lsnm.git
 
 ### How to combine or "merge" changes made by other people to the repo wih your own changes
 
@@ -35,6 +39,7 @@ You have to use "pull-then-push" approach, which means you have to pull changes 
 
     $ git pull origin master
     $ git push origin master
+
 The following basic commands are useful to keep track of changes to the LSNM software: 
 
 ### To show the status of changes to the code:
@@ -104,10 +109,6 @@ The following basic commands are useful to keep track of changes to the LSNM sof
 ### How to push changes to the repository on the server:
 
     $ git push origin master
-
-Where 'origin' has been defined as:
-
-    $ git remote add origin user@helix.nih.gov:/home/horwitzb/bhguest/sgihome/LSNM.git
 
 The following is an example screenshot of the gitk application, which allows you to visulalize the history of changes/updates to the LSNM directory:
 
