@@ -18,4 +18,4 @@ To run Matlab remotely, you need to tunnel the X-windows connection through the 
 
     $ ssh -X username@helix.nih.gov
 
-After pressing <Enter>, you will have to provide your Helix password, after which the Matlab window will be displayed on your local terminal.
+After pressing \<Enter\>, you will have to provide your Helix password, after which the Matlab window will be displayed on your local terminal.
