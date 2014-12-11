@@ -1,31 +1,31 @@
-1. [[Introduction|Home]]
+[[Introduction|Home]]
 
-3. [[LSNM directory structure]]
+[[Overview of LSNM]]
 
-4. [[Setting the path for LSNM]]
+[[LSNM directory structure]]
 
-5. [[Anatomy of a simulated trial]]
+[[Setting the path for LSNM]]
 
-6. [[Basic simulation commands]]
+[[Anatomy of a simulated trial]]
 
-7. [[Netgen code files]]
+[[Basic simulation commands]]
 
-8. [[Sim code files]]
+[[Netgen code files]]
 
-9. [[Setting up an LSNM network]]
+[[Sim code files]]
 
-10. [[Simulating a single trial]]
+[[Setting up an LSNM network]]
 
-11. [[Example: Extended auditory model]]
+[[Simulating a single trial]]
 
-12. [[How to run a visual batch simulation]]
+[[Example: Extended auditory model]]
 
-13. [[How to run an auditory batch simulation]]
+[[How to run a visual batch simulation]]
 
-14. [[Git (version control system)]]
+[[How to run an auditory batch simulation]]
 
-15. [[Useful Linux commands]]
+[[Git (version control system)]]
 
-16. [[LSNM batch files]]
+[[Useful Linux commands]]
 
-17. [[Overview of LSNM]]
+[[LSNM batch files]]
