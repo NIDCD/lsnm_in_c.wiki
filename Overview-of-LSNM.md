@@ -1,5 +1,3 @@
-Large – Scale Neural Modeling:	Overview
-
 The large-scale modeling software we use consists of four main components:
 
 1.  The visual model developed by Tagamets and Horwitz.
