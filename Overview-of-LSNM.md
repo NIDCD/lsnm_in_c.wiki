@@ -1,5 +1,3 @@
-Written by Barry Horwitz, June 2005
-
 Large – Scale Neural Modeling:	Overview
 
 The large-scale modeling software we use consists of four main components:
