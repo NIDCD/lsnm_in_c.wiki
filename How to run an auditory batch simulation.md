@@ -73,7 +73,7 @@ Go the the _/code_ directory and use the following command sequence.
     $ make mkbatchb_au        # makes the executable in the /bin
     $ cd ..
     $ ./bin/mkbatchb_au       # runs the executable to produce the batchfile,
-    $ batchb_au               # runs the batch
+    $ ./batchb_au               # runs the batch
 
 All of the output files from the batch will be placed in the directory
 specified in line 1 of the corresponding _*.in_ file.
@@ -91,7 +91,7 @@ and use the following sequence of commands while in the directory _code_:
 
     $ make mkcatout_au
     $ ../bin/mkcatout_au
-    $ catout_au
+    $ ./catout_au
 
 Depending on the number of subjects/attention level/trials, this program can
 take quite awhile.  It traverses all of the output directories, unzips the
