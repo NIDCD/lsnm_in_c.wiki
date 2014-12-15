@@ -1,38 +1,33 @@
-Written by Theresa Long, 1998. Last updated May 2000.
+Written by Theresa Long, 1998. 
 
-List of codes for generating shell script to run sim1 for multi-cases
+Updated by Antonio Ulloa, December 2014.
 
-All source codes and input files are in helix's /home/horwitz/theresa/code.
-All executables are in helix's /home/horwitz/theresa/bin.
-~lnspet/tlong/save/code on alw has an identical copy of the code directory
-/u1/optic/fmri/code on freud has an identical copy of the helix code directory
-/u1/optic/fmri/bin on freud has an identical copy of the helix bin directory
+### File names for generating shell script to run simulations for multi-cases
 
-
-CASE		 	SHELL SCRIPT 	INPUT PARAM.	OUTPUT
-			GENERATOR	FILE 		FILE
-
-right side only		mkbatchr	mkbatchr.in	batchr
-form input
-
-right side only		mkbatchrn	mkbatchrn.in	batchrn
-random noise input
-
-right side only		r2batch		r2batch.in	batchr2
-two paths
-
-right side only		alzbatchr	alzbatchr.in	batchalz
-alzheimer
-
-left side only		mkbatchl	mkbatchl.in	batchl (that's el)
-form input
-
-left side only		mkbatchln	mkbatchln.in	batchln	(that's el)
-random noise input
-
-both sides		mkbatch		mkbatch.in	batch0
-right-form input
-left-ran. noise input
+CASE		   |	SHELL SCRIPT 	INPUT PARAM.	OUTPUT
+		   |	GENERATOR	FILE 		FILE
+---------------------------------------------------------------------------
+right side only	   |	mkbatchr	mkbatchr.in	batchr
+form input         |
+                   |
+right side only	   |	mkbatchrn	mkbatchrn.in	batchrn
+random noise input |
+                   |
+right side only	   |	r2batch		r2batch.in	batchr2
+two paths          |
+                   |
+right side only	   |	alzbatchr	alzbatchr.in	batchalz
+alzheimer          |
+                   |
+left side only     |    mkbatchl	mkbatchl.in	batchl (that's el)
+form input         |
+                   |      
+left side only     |	mkbatchln	mkbatchln.in	batchln	(that's el)
+random noise input |
+                   |
+both sides	   |	mkbatch		mkbatch.in	batch0
+right-form input   |
+left-ran. noise input |
 
 same as above, but	mkbatchw	mkbatchw.in	batchw
 with weakened connections
