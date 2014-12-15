@@ -8,7 +8,7 @@ they exist in your _bin_ directory.
 
 In the directory _code_, type the following:
 
-    //$ make altgenw
+    $ make altgenw
     $ make altgenw_L
     $ make crossws
     $ make crosswt_i
