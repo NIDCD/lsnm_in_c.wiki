@@ -4,6 +4,7 @@ Updated by Antonio Ulloa, December 2014.
 
 ### File names for generating shell script to run simulations for multi-cases
 
+
 CASE		   |	SHELL SCRIPT 	INPUT PARAM.	OUTPUT
 		   |	GENERATOR	FILE 		FILE
 ---------------------------------------------------------------------------
@@ -25,6 +26,12 @@ form input         |
 left side only     |	mkbatchln	mkbatchln.in	batchln	(that's el)
 random noise input |
                    |
+
+
+
+
+
+
 both sides	   |	mkbatch		mkbatch.in	batch0
 right-form input   |
 left-ran. noise input |
