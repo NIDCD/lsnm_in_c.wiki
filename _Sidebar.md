@@ -27,5 +27,3 @@
 [[Git (version control system)]]
 
 [[Useful Linux commands]]
-
-[[LSNM batch files]]
