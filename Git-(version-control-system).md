@@ -25,6 +25,10 @@ where _origin_ has been defined as:
 
     $ git remote add origin git@github.com:NIDCD/lsnm.git
 
+### How to show a list of remotes:
+
+    $ git remote -v
+
 ### How to combine or "merge" changes made by other people to the repo wih your own changes
 
     $ git merge origin
