@@ -39,9 +39,9 @@ As LSNM makes reference to a directory path relative an environmental variable c
 
         $ echo $LSNM
 
-### 3. Create a batch file and run the simulation
+### 3. Recompile executables
 
-* Make executables:
+* Type the following in order to recompile the executables:
 
         $ cd $LSNM/code
         $ make altgenw
@@ -56,6 +56,8 @@ As LSNM makes reference to a directory path relative an environmental variable c
         $ make netgenC_L
         $ cd $LSNM/code/sim
         $ make sim1
+
+### 4. Create a batch file and run the simulation
 
 * Make the batch:
 
