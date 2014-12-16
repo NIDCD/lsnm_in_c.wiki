@@ -10,9 +10,13 @@ The following tutorial will show you how to install LSNM and perform a visual De
 
 * Unzip the file in your preferred location:
 
-        $ unzip lsnm-master.zip 
+        $ unzip lsnm-master.zip
 
-* NOTE: If you do not have access to an internet browser you can grab a copy of the LSNM repository by typing the following command on your local Unix workstation:
+* Change the name of the lsnm directory (to keep the **sim** executable from having problems with the special character **-**:
+
+        $ mv lsnm-master lsnm
+
+* NOTE: If you do not have access to an internet browser you can grab a copy of the LSNM repository by typing the following command on your local Unix workstation. Please note that at a directory called **sim** will be created in the directory where you are currently located:
 
         $ git clone https://github.com/NIDCD/lsnm.git
 
@@ -26,7 +30,7 @@ As LSNM makes reference to a directory path relative an environmental variable c
 
 * Add the following variable declaration at the end of **.bash_profile**. Please note that the following assumes that the LSNM directory structure was stored within the directory called **lsnm-master** just under your home directory, but please adjust the name if that is not the case:
 
-        LSNM=$HOME/lsnm-master/visual/
+        LSNM=$HOME/lsnm/visual/
         export LSNM
 
 * Save the file and exit
