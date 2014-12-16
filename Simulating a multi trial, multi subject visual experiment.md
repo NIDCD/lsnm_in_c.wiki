@@ -66,7 +66,7 @@ which are explained in the actual file.  Also, you should change the sequence
 file(s) that particular batch uses to reflect the organization of inputs you
 want.
 
-### How to actually run a simulation (using mkbatchb_au as an example)
+### How to actually run a simulation (using mkbatchb as an example)
 
 Go the the _/code_ directory and use the following command sequence.
 
