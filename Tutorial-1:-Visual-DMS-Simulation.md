@@ -41,12 +41,9 @@ As LSNM makes reference to a directory path relative an environmental variable c
 
 ### Create a batch file run the simulation
 
-* Go to the subdirectory **code**:
-
-        $ cd $LSNM/code
-
 * Make executables:
 
+        $ cd $LSNM/code
         $ make altgenw
         $ make altgenw_L
         $ make crossws
@@ -54,6 +51,11 @@ As LSNM makes reference to a directory path relative an environmental variable c
         $ make genw
         $ make mkattn
         $ make mkinput
+        $ cd $LSNM/code/netgen
+        $ make netgenC
+        $ make netgenC_L
+        $ cd $LSNM/code/sim
+        $ make sim1
 
 * Make the batch:
 
