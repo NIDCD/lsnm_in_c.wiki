@@ -4,13 +4,15 @@ The following tutorial will show you how to perform a visual DMS simulation.
 
 * Launch Firefox or another web browser available on your local Unix workstation and copy/paste the following internet address (or just click on the highlighted link if you are in a browser already): <https://github.com/NIDCD/lsnm>. 
 
-* When the LSNM Github page displays, click on the button **Download ZIP** located on the right sidebar. Click on _Save File_ to download the zip file containing the LSNM code to your _Downloads_ folder. 
+* When the LSNM Github page displays, click on the button **Download ZIP** located on the right sidebar. Click on **Save File** to download the zip file containing the LSNM code to your **Downloads** folder. 
 
-* Inspect your downloads folder to make sure you have downloaded the LSNM files. There should be a file called _lsnm-master.zip_ in it.
+* Inspect your downloads folder to make sure you have downloaded the LSNM files. There should be a file called **lsnm-master.zip** in it.
 
 * Unzip the file in your preferred location 
 
 * NOTE: If you do not have access to an internet browser you can grab a copy of the LSNM repository by typing the following command on your local Unix workstation:
 
         $ git clone https://github.com/NIDCD/lsnm.git
+
+### 2. Initialize the environment variable 
 
