@@ -1,3 +1,5 @@
 The following tutorial will show you how to perform a visual DMS simulation.
 
-1. Download a copy of LSNM to your local workstation
+### 1. Download a copy of LSNM to your local workstation
+
+Launch Firefox or another web browser available in your local linux workstation and copy/paste the following address: <https://github.com/NIDCD/lsnm>. When the LSNM Github page displays, click on the button **Download ZIP** located on the right sidebar. 
