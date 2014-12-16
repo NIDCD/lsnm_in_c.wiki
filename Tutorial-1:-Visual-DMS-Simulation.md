@@ -39,7 +39,7 @@ As LSNM makes reference to a directory path relative an environmental variable c
 
         $ echo $LSNM
 
-### Create a batch file run the simulation
+### 3. Create a batch file and run the simulation
 
 * Make executables:
 
