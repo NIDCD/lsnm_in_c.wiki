@@ -12,5 +12,5 @@ The following tutorial will show you how to perform a visual DMS simulation.
 
 * NOTE: If you do not have access to an internet browser you can grab a copy of the LSNM repository by typing the following command on your local Unix workstation:
 
-    $ git clone https://github.com/NIDCD/lsnm.git
+        $ git clone https://github.com/NIDCD/lsnm.git
 
