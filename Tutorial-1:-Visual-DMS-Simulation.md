@@ -2,6 +2,8 @@ The following tutorial will show you how to install LSNM and perform a visual De
 
 ### 1. Download a copy of LSNM to your local workstation
 
+If you already have a working copy of LSNM, go directly to **step 2**
+
 * Launch Firefox or another web browser available on your local Unix workstation and copy/paste the following internet address (or just click on the highlighted link if you are in a browser already): <https://github.com/NIDCD/lsnm>. 
 
 * When the LSNM Github page displays, click on the button **Download ZIP** located on the right sidebar. Click on **Save File** to download the zip file containing the LSNM code to your **Downloads** folder. 
