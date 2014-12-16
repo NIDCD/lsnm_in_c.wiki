@@ -20,9 +20,9 @@
 
 [[Example: Extended auditory model]]
 
-[[How to run a visual batch simulation]]
+[[Simulating a multi-trial, multi-subject visual experiment]]
 
-[[How to run an auditory batch simulation]]
+[[Simulating a multi-trial, multi-subject auditory experiment]]
 
 [[Git (version control system)]]
 
