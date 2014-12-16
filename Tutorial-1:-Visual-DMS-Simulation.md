@@ -81,3 +81,7 @@ As LSNM makes reference to a directory path relative an environmental variable c
         $ cd $LSNM/RGC
 
 * Execute python code that shows output in individual plots:
+
+        $ cd $LSNM/RGC/subj1/b30/trial1
+        $ gunzip *.gz
+        $ python $LSNM/code/visualization/plotVisual.py &
