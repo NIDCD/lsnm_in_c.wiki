@@ -61,7 +61,7 @@ As LSNM makes reference to a directory path relative an environmental variable c
 
         $ cd $LSNM/code
         $ make mkbatchb
-        $ cd ..
+        $ cd $LSNM
         $ ./bin/mkbatchb
 
 * Now execute it!
