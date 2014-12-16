@@ -1,4 +1,4 @@
-The following tutorial will show you how to perform a visual Delay Match-to-Sample (DMS) simulation.
+The following tutorial will show you how to install LSNM and perform a visual Delay Match-to-Sample (DMS) simulation.
 
 ### 1. Download a copy of LSNM to your local workstation
 
@@ -39,6 +39,25 @@ As LSNM makes reference to a directory path relative an environmental variable c
 
         $ echo $LSNM
 
+### Create a batch file run the simulation
 
+* Go to the subdirectory **code**:
 
-    
+        $ cd $LSNM/code
+
+* Make executables:
+
+        $ make altgenw
+        $ make altgenw_L
+        $ make crossws
+        $ make crosswt_i
+        $ make genw
+        $ make mkattn
+        $ make mkinput
+
+* Make the batch:
+
+        $ make mkbatchb
+        $ cd ..
+        $ ./bin/mkbatchb
+        $ ./batchb
