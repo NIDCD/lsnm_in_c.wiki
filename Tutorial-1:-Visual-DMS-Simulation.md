@@ -1,4 +1,4 @@
-The following tutorial will show you how to perform a visual DMS simulation.
+The following tutorial will show you how to perform a visual Delay Match-to-Sample (DMS) simulation.
 
 ### 1. Download a copy of LSNM to your local workstation
 
@@ -8,15 +8,17 @@ The following tutorial will show you how to perform a visual DMS simulation.
 
 * Inspect your downloads folder to make sure you have downloaded the LSNM files. There should be a file called **lsnm-master.zip** in it.
 
-* Unzip the file in your preferred location. 
+* Unzip the file in your preferred location:
+
+        $ unzip lsnm-master.zip 
 
 * NOTE: If you do not have access to an internet browser you can grab a copy of the LSNM repository by typing the following command on your local Unix workstation:
 
         $ git clone https://github.com/NIDCD/lsnm.git
 
-### 2. Initialize the Unix environment variable **\$LSNM**
+### 2. Initialize the Unix environment variable **$LSNM**
 
-As LSNM makes reference to a directory path relative an environmental variable called **\$LSNM**, one needs to declare and initialize that variable. 
+As LSNM makes reference to a directory path relative an environmental variable called **$LSNM**, one needs to declare and initialize that variable. 
 
 * Go to your home directory.
 
@@ -26,14 +28,14 @@ As LSNM makes reference to a directory path relative an environmental variable c
 
         $ emacs .bash_profile &
 
-* Add the following variable declaration at the end of **.bash_profile**:
+* Add the following variable declaration at the end of **.bash_profile**. Please note that the following assumes that the LSNM directory structure was stored within the directory called **lsnm-master** just under your home directory, but please adjust the name if that is not the case:
 
-        LSNM=$HOME/lsnm/visual/
+        LSNM=$HOME/lsnm-master/visual/
         export LSNM
 
 * Save the file and exit
 
-* Upload the **\$LSNM** variable to memory by typing the command below. You only need to do this once as when you log in to your workstation in the future it will be done automatically:
+* Upload the **$LSNM** variable to memory by typing the command below. You only need to do this once as when you log in to your workstation in the future it will be done automatically:
 
         $ source .bash_profile
 
