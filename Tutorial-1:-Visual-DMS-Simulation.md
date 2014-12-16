@@ -73,3 +73,11 @@ As LSNM makes reference to a directory path relative an environmental variable c
 * Now execute it!
 
         $ ./batchb
+
+### 5. Plot your output
+
+* Verify that the output files have been created (you should be able to see a directory structure organizing output files by subject then by trial):
+
+        $ cd $LSNM/RGC
+
+* Execute python code that shows output in individual plots:
