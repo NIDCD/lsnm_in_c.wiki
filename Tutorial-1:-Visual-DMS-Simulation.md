@@ -80,7 +80,7 @@ As LSNM makes reference to a directory path relative an environmental variable c
 
         $ cd $LSNM/RGC
 
-* Execute python code that shows output in individual plots:
+* Execute python code that plots simulated electrophysiological data from subject 1 / trial 1:
 
         $ cd $LSNM/RGC/subj1/b30/trial1
         $ gunzip *.gz
