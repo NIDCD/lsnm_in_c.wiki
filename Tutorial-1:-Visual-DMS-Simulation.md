@@ -20,13 +20,9 @@ The following tutorial will show you how to perform a visual Delay Match-to-Samp
 
 As LSNM makes reference to a directory path relative an environmental variable called **$LSNM**, one needs to declare and initialize that variable. 
 
-* Go to your home directory.
+* Launch a text editor (e.g., emacs) and open the file **.bash_profile**, located in your home directory:
 
-        $ cd ~
-
-* Launch a text editor (e.g., emacs) and open the file **.bash_profile**
-
-        $ emacs .bash_profile &
+        $ emacs ~/.bash_profile &
 
 * Add the following variable declaration at the end of **.bash_profile**. Please note that the following assumes that the LSNM directory structure was stored within the directory called **lsnm-master** just under your home directory, but please adjust the name if that is not the case:
 
@@ -35,9 +31,13 @@ As LSNM makes reference to a directory path relative an environmental variable c
 
 * Save the file and exit
 
-* Upload the **$LSNM** variable to memory by typing the command below. You only need to do this once as when you log in to your workstation in the future it will be done automatically:
+* Upload the **$LSNM** variable to memory by typing the command below. Please note that you only need to do this once as it will be done automatically in the future every time you log in to your local workstation:
 
-        $ source .bash_profile
+        $ source ~/.bash_profile
+
+* Double-check that the variable **$LSNM** has been successfully uploaded to the environment by printing out the contents of it:
+
+        $ echo $LSNM
 
 
 
