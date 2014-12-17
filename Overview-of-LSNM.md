@@ -1,11 +1,11 @@
-The large-scale modeling software we use consists of four main components:
+### The large-scale modeling software consists of four main components:
 
 1.  The visual model developed by Tagamets and Horwitz.
 2.  The auditory model developed by Husain and Horwitz.
 3.  The batch-processing system developed by Long and Horwitz.
 4.  The functional connectivity modifications of (3) developed by Warner and Horwitz.
 
-There are several other modules that have not been incorporated directly into this system yet (6-01-05):
+### The following modules were not incorporated directly into this system:
 
 5.  The module for simulating TMS and PET/fMRI developed by Husain et al.
 6.  The long-duration auditory module developed by Ulloa et al.
@@ -13,7 +13,7 @@ There are several other modules that have not been incorporated directly into th
 8.  The additions to the response module under development by Wen, Contreras-Vidal et al.
 9.  The MEG simulation material developed by Horwitz (with some help from Huan Luo) and Feng Rong.
 
-Major Documents
+### Major Documents
 
 1.  Large-Scale Neural Modeling Manual – Written by Antonio Ulloa (and Fatima Husain) – Contains information about the visual and auditory model, with the focus on the latter.
 
