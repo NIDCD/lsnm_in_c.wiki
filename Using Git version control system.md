@@ -12,7 +12,7 @@ The LSNM repository can be downloaded by either
 
 * "cloning" the repository using you local version of git or github. 
 
-If you download the ZIP file using an internet browser, you will have an isolated copy of the software and any changes you make to it will not be incorporated into the repository. On the other hand, if you clone the repository using your local git or github, you will be able to "push" changes or updates back to the repository. Below, I explain in more detail how to clone LSNM and push changes/updates to the central repository using the **git** command.
+If you download the ZIP file using an internet browser, you will have an isolated copy of the software and any changes you make to it will not be incorporated into the repository. On the other hand, if you clone the repository using your local git or github, you will be able to "push" changes or updates back to the repository. Below, I explain in more detail how to clone LSNM and push changes/updates to the central repository using the Unix/Linux **git** command.
 
 ### How to grab a copy of the LSNM repository using linux git
 
