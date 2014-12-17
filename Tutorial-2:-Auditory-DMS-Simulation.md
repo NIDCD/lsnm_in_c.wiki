@@ -58,7 +58,7 @@ As LSNM makes reference to a directory path relative an environmental variable c
         $ make genw_au
         $ make mkattn_au
         $ cd $LSNM/code/netgen
-        $ make netgenC
+        $ make netgenC_au
         $ make netgenC_L_au
         $ cd $LSNM/code/sim
         $ make au_sim1
