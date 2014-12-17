@@ -48,7 +48,7 @@ As LSNM makes reference to a directory path relative an environmental variable c
 
 ### 3. Recompile executables
 
-* Type the following in order to recompile the executables:
+* Type the following commands in order to recompile the executables:
 
         $ cd $LSNM/code
         $ make altgenw_au
