@@ -89,7 +89,7 @@ As LSNM makes reference to a directory path relative an environmental variable c
         $ gunzip *.gz
         $ python $LSNM/code/visualization/plotVisual.py &
 
-* Now go to matlab and execute an animation of the simulation:
+* Now go to matlab and execute an animation of the simulation (note that you will need to add **$LSNM/code/visualization** to your path in matlab before running the animation):
 
         $ matlab &
         fx> loadmovieB
