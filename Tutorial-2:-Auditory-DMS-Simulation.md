@@ -80,15 +80,15 @@ As LSNM makes reference to a directory path relative an environmental variable c
 
 * Verify that the output files have been created (you should be able to see a directory structure organizing output files by subject then by trial):
 
-        $ cd $LSNM/RGC
+        $ cd $LSNM/batchb_output
+        $ ls
 
-* Execute python code that plots simulated electrophysiological data from subject 1 / trial 1:
+* Now unzip simulated electrophysiological data from subject 1 / trial 1:
 
-        $ cd $LSNM/RGC/subj1/b30/trial1
+        $ cd $LSNM/batchb_output/subj1/b30/trial1
         $ gunzip *.gz
-        $ python $LSNM/code/visualization/plotVisual.py &
 
-* Now go to matlab and execute an animation of the simulation:
+* And go to matlab and execute an animation of the simulation:
 
         $ matlab &
         fx> loadmovieB
