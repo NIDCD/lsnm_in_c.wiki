@@ -3,7 +3,7 @@ LSNM makes use of an environment variable called **$LSNM** to locate the working
     LSNM=$HOME/location/of/LSNM/files
     export LSNM
 
-The first time you set that up you will need to force linux to read the .bash_profile and upload it to memory by typing the following on the command line:
+The first time you set that up you will need to force Unix to read the .bash_profile and upload it to memory by typing the following on the command line:
 
     $ source .bash_profile
 
