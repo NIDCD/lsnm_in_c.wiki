@@ -6,9 +6,9 @@
 
 [[Setting the path for LSNM]]
 
-[[Anatomy of a simulated trial]]
-
 [[Basic simulation commands]]
+
+[[Anatomy of a simulated trial]]
 
 [[Netgen code files]]
 
