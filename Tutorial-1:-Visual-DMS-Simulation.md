@@ -1,4 +1,4 @@
-The following tutorial will show you how to install LSNM and perform a visual Delay Match-to-Sample (DMS) simulation.
+The following tutorial will show you how to install LSNM and perform a visual Delayed Match-to-Sample (DMS) simulation.
 
 NOTE: If you already have a working copy of LSNM, go directly to **STEP 2**
 
