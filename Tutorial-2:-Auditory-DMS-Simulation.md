@@ -88,7 +88,7 @@ As LSNM makes reference to a directory path relative an environmental variable c
         $ cd $LSNM/batchb_output/subj1/b30/trial1
         $ gunzip *.gz
 
-* And go to matlab and execute an animation of the simulation:
+* And go to matlab and plot your data. You will need to add the $LSNM/code/visualization directory to your path in matlab before plot:
 
         $ matlab &
-        fx> loadmovieB
+        fx> plotauditory
