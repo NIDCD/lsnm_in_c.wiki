@@ -1,4 +1,4 @@
-The LSNM central repository is located at GitHub (https://github.com/NIDCD/lsnm) and can be either downloaded or cloned.
+The LSNM central repository is located at GitHub (https://github.com/NIDCD/lsnm) and can be either **downloaded** or **cloned**.
 
 ### Downloading LSNM
 
