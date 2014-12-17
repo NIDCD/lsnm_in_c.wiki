@@ -18,8 +18,6 @@
 
 [[Simulating a single trial]]
 
-[[Example: Extended auditory model]]
-
 [[Simulating a multi-trial, multi-subject visual experiment]]
 
 [[Simulating a multi-trial, multi-subject auditory experiment]]
