@@ -1,9 +1,7 @@
-To set up the path of the directory of LSNM, you need to add the following lines to your .bash_profile:
+In order to run LSNM simulations on your Unix workstation, you will need to let the system know the location of LSNM. To do that, you need to declare the value of the environment variable **$LSNM** by adding the following two lines at the end of your .bash_profile:
 
     LSNM=$HOME/location/of/LSNM/files
-
     export LSNM
-
 
 The first time you set that up you will need to force linux to read the .bash_profile and upload it to memory by doing the following:
 
