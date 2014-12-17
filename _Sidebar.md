@@ -24,10 +24,10 @@
 
 [[Simulating a multi-trial, multi-subject auditory experiment]]
 
-[[Using Git version control system]]
-
 [[Tutorial 1: Visual DMS simulation]]
 
 [[Tutorial 2: Auditory DMS simulation]]
 
 [[Appendix A: Useful Unix commands]]
+
+[[Appendix B: Useful Git commands]]
