@@ -4,7 +4,7 @@ The LSNM central repository is located at GitHub (https://github.com/NIDCD/lsnm)
 * the Mac Github app (downloadable from https://mac.github.com), or 
 * the Windows GitHub application (downloadable from https://windows.github.com). 
 
-If you preferred, it is also possible to use the linux GUI interface of _git_ called _gitk_ and git _gui_. The description below refers only to the github access through the command "git" on Linux.
+If preferred, it is possible to use the linux GUI interface of _git_ called _gitk_ (browsing files) and git _gui_ (cloning and pushing files back to the online repository). The description below refers only to the github access through the command "git" on Linux.
 
 The LSNM repository can be downloaded by either clicking on the button **Download ZIP** on the right sidebar of the github page or by "cloning" the repository using you local version of git or github. If you download the ZIP file, you will have an isolated copy of the software and any changes you make to it will not be incorporating into the repository. On the other hand, if you clone the repository you will be able to "push" changes or updates back to the repository.
 
