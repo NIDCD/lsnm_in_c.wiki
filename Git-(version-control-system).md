@@ -1,6 +1,6 @@
-The LSNM central repository is located at GitHub (https://github.com/NIDCD/lsnm). It can be accessed by using 
+The LSNM central repository is located at GitHub (https://github.com/NIDCD/lsnm) and it can be accessed by using:
 
-* the command line "git" distribution, or 
+* the text-based command "git", included in Unix/Linux, or 
 * the Mac Github app (downloadable from https://mac.github.com), or 
 * the Windows GitHub application (downloadable from https://windows.github.com). 
 
