@@ -4,6 +4,8 @@
 
 [[LSNM directory structure]]
 
+[[Downloading LSNM]]
+
 [[Setting the path for LSNM]]
 
 [[Basic simulation commands]]
