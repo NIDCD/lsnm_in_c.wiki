@@ -30,4 +30,4 @@
 
 [[Tutorial 2: Auditory DMS simulation]]
 
-[[Appendix A: Useful Unix/Linux commands]]
+[[Appendix A: Useful Unix commands]]
