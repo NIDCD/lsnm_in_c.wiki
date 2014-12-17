@@ -20,7 +20,7 @@ The following command downloads a copy of the LSNM repository to your local syst
 
     $ git clone https://github.com/NIDCD/lsnm.git
 
-Please note that there previous command will create a directory called "lsnm" in your current directory so any other directory named "lsnm" might/will be overwritten!
+Please note that there previous command will create a directory called "lsnm" in your current directory so any other directory previously named "lsnm" and located in the same directory might (will) be overwritten!
 
 ### How to retrieve new work done by other people from the repository:
 
