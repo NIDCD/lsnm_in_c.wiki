@@ -26,8 +26,8 @@
 
 [[Using Git version control system]]
 
-[[Useful Linux commands]]
-
 [[Tutorial 1: Visual DMS simulation]]
 
 [[Tutorial 2: Auditory DMS simulation]]
+
+[[Appendix A: Useful Unix/Linux commands]]
