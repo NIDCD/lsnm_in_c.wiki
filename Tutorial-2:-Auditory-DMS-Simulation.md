@@ -9,7 +9,7 @@ NOTE: If you already have a working copy of LSNM, go directly to **STEP 2**
 
 * When the LSNM Github page displays, click on the button **Download ZIP** located on the right sidebar. Click on **Save File** to download the zip file containing the LSNM code to your **Downloads** folder. 
 
-* Inspect your downloads folder to make sure you have downloaded the LSNM files. There should be a file called **lsnm-master.zip** in it.
+* Inspect your **Downloads** folder to make sure you have downloaded the LSNM files. There should be a file called **lsnm-master.zip** in it.
 
 * Unzip the file in your preferred location:
 
@@ -33,7 +33,7 @@ As LSNM makes reference to a directory path relative an environmental variable c
 
 * Add the following variable declaration at the end of **.bash_profile**. Please note that the following assumes that the LSNM directory structure was stored within the directory called **lsnm-master** just under your home directory, but please adjust the name if that is not the case:
 
-        LSNM=$HOME/lsnm/visual/
+        LSNM=$HOME/lsnm/auditory/
         export LSNM
 
 * Save the file and exit
@@ -51,31 +51,30 @@ As LSNM makes reference to a directory path relative an environmental variable c
 * Type the following in order to recompile the executables:
 
         $ cd $LSNM/code
-        $ make altgenw
-        $ make altgenw_L
-        $ make crossws
-        $ make crosswt_i
-        $ make genw
-        $ make mkattn
-        $ make mkinput
+        $ make altgenw_au
+        $ make altgenw_L_au
+        $ make crossws_au
+        $ make crosswt_au_i
+        $ make genw_au
+        $ make mkattn_au
         $ cd $LSNM/code/netgen
         $ make netgenC
-        $ make netgenC_L
+        $ make netgenC_L_au
         $ cd $LSNM/code/sim
-        $ make sim1
+        $ make au_sim1
 
 ### 4. Create a batch file and run the simulation
 
 * Make the batch:
 
         $ cd $LSNM/code
-        $ make mkbatchb
+        $ make mkbatchb_au
         $ cd $LSNM
-        $ ./bin/mkbatchb
+        $ ./bin/mkbatchb_au
 
 * Now execute it!
 
-        $ ./batchb
+        $ ./batchb_au
 
 ### 5. Plot your output
 
