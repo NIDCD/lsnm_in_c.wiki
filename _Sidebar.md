@@ -24,7 +24,7 @@
 
 [[Simulating a multi-trial, multi-subject auditory experiment]]
 
-[[Git (version control system)]]
+[[Using Git version control system]]
 
 [[Useful Linux commands]]
 
