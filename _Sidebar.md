@@ -10,9 +10,7 @@
 
 [[Installing LSNM on MacOS]]
 
-[[Basic simulation commands]]
-
-[[Anatomy of a simulated trial]]
+[[Basic LSNM commands]]
 
 [[Netgen code files]]
 
