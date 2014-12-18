@@ -2,9 +2,9 @@
 
 [[Overview of LSNM]]
 
-[[LSNM directory structure]]
-
 [[Downloading LSNM]]
+
+[[LSNM directory structure]]
 
 [[Setting the path for LSNM]]
 
