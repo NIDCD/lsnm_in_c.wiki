@@ -6,4 +6,4 @@ Whereas the LSNM was written for Unix systems, it is possible to run LSNM on a M
 4. Download gcc compiler for MacOS, if not already installed.
 5. Erase object files (**\*.o**) from subdirectories **code**, **code/netgen**, and **code/sim**.
 6. Edit **unixmain.cc** in subdirectories **code**, **code/netgen**, and **code/sim** to change **"main"** declarations to **"int main"**.
-7. Rebuild object files and executables in subdirectories **code**, **code/netgen**, **code/sim** using makefiles provided.
+7. Rebuild object files and executables in subdirectories **code**, **code/netgen**, and **code/sim** using makefiles provided.
