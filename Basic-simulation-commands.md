@@ -1,4 +1,4 @@
-Two executables are used: **netgen**, to generate the network, and **sim**, to execute a given simulation:
+Generally speaking, there are two executables used in LSNM: **netgen** (and its variants netgen1, netgenk, netgenA, netgenC, netgenC_au, netgenC_L, and netgenC_L_au), which is used to generate connecting weights among nodes in the neural network, and **sim** (sim1 and au_sim1), which is used to simulate an experimental script.
 
 * netgen
  
