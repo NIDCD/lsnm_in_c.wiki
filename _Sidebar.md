@@ -4,11 +4,11 @@
 
 [[Downloading LSNM]]
 
+[[Installing LSNM on MacOS]]
+
 [[LSNM directory structure]]
 
 [[Setting the path for LSNM]]
-
-[[Installing LSNM on MacOS]]
 
 [[Basic LSNM commands]]
 
