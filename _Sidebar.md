@@ -8,6 +8,8 @@
 
 [[Setting the path for LSNM]]
 
+[[Running LSNM on MacOS]]
+
 [[Basic simulation commands]]
 
 [[Anatomy of a simulated trial]]
