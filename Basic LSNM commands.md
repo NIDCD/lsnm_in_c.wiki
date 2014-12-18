@@ -1,16 +1,16 @@
 Generally speaking, there are two executables used in LSNM: **netgen** (and its variants netgen1, netgenk, netgenA, netgenC, netgenC_au, netgenC_L, and netgenC_L_au), which is used to generate connecting weights among nodes in the neural network, and **sim** (sim1 and au_sim1), which is used to create nodes in the neural network (i.e., brain regions) and to simulate an experimental script.
 
-* netgen
+### Netgen
  
 SYNOPSIS: **netgen** *.ws
 
-DESCRIPTION: For the given *.ws file, it generates a weights file $*.w$. The script shells can be used here to execute netgen1 on several files. The script shell is called ''mkweights''.
+DESCRIPTION: For the given *.ws file, describing how a brain region is connected to another, it generates a weights file $*.w$, specifying each individual connecting weight among elements of two brain regions. A script can be used to execute **netgen** on several files at once (i.e., batch processing). 
 
-* sim
+### Sim
  
 SYNOPSIS: **sim** *.s
 
-DESCRIPTION: Given an experimental trial script, it generates network nodes (i.e., brain regions), executes a simulation, and generates output files.
+DESCRIPTION: Given a description of neural network nodes (i.e., brain regions), connecting weights among nodes, and an experimental trial script, it executes a simulation and generates output files for a single trial. A script can be used here are well to execute **sim** under different experimental conditions in order to simulate multi-trial, multi-subject experiments (see [[Simulating a multi-trial, multi-subject visual experiment]] and [[Simulating a multi-trial, multi-subject auditory experiments]]).
 
 The process of network generation and simulation for a neural network model is schematized below:
 
