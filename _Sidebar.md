@@ -8,7 +8,7 @@
 
 [[Setting the path for LSNM]]
 
-[[Running LSNM on MacOS]]
+[[Installing LSNM on MacOS]]
 
 [[Basic simulation commands]]
 
