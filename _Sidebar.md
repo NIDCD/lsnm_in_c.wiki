@@ -14,8 +14,6 @@
 
 [[Setting up an LSNM network]]
 
-[[Simulating a single trial]]
-
 [[Simulating a multi-trial, multi-subject visual experiment]]
 
 [[Simulating a multi-trial, multi-subject auditory experiment]]
