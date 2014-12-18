@@ -10,7 +10,7 @@ DESCRIPTION: For the given *.ws file, describing how a brain region is connected
  
 SYNOPSIS: **sim** *.s
 
-DESCRIPTION: Given a description of neural network nodes (i.e., brain regions), connecting weights among nodes, and an experimental trial script, it executes a simulation and generates output files for a single trial. A script can be used here are well to execute **sim** under different experimental conditions in order to simulate multi-trial, multi-subject experiments (see [[Simulating a multi-trial, multi-subject visual experiment]] and [[Simulating a multi-trial, multi-subject auditory experiments]]).
+DESCRIPTION: Given a description of neural network nodes (i.e., brain regions), connecting weights among nodes, and an experimental trial script, it executes a simulation and generates output files for a single trial. A script can be used here are well to execute **sim** under different experimental conditions in order to simulate multi-trial, multi-subject experiments (see [[Simulating a multi-trial, multi-subject visual experiment]] and [[Simulating multi-trial, multi-subject auditory experiments]]).
 
 The process of network generation and simulation for a neural network model is schematized below:
 
