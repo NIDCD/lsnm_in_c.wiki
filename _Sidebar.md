@@ -12,10 +12,6 @@
 
 [[Basic LSNM commands]]
 
-[[Netgen code files]]
-
-[[Sim code files]]
-
 [[Setting up an LSNM network]]
 
 [[Simulating a single trial]]
@@ -31,3 +27,7 @@
 [[Appendix A: Useful Unix commands]]
 
 [[Appendix B: Useful Git commands]]
+
+[[Appendix C: List of netgen files]]
+
+[[Appendix D: List of sim files]]
