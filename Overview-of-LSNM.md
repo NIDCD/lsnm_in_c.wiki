@@ -1,9 +1,9 @@
 ### The large-scale modeling software consists of four main components:
 
-1.  The visual model developed by Tagamets and Horwitz.
-2.  The auditory model developed by Husain and Horwitz.
-3.  The batch-processing system developed by Long and Horwitz.
-4.  The functional connectivity modifications of (3) developed by Warner and Horwitz.
+1.  The **visual model** developed by Tagamets and Horwitz.
+2.  The **auditory model** developed by Husain and Horwitz.
+3.  The **batch-processing** system developed by Long and Horwitz.
+4.  The **functional connectivity** modifications of (3) developed by Warner and Horwitz.
 
 ### The following modules were not incorporated directly into this system:
 
