@@ -1,6 +1,6 @@
 # Definition of a network
 
-As mentioned in [[Basic LSNM commands]], **<au*.s>** files should include a definition of each node in the neural network to be simulated.
+As mentioned in [[Basic LSNM commands]], **\<au*.s\>** files should include a definition of each node in the neural network to be simulated.
 
 ## Commands
 
