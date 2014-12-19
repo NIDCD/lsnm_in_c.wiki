@@ -21,4 +21,4 @@
 
 3.  LSNM_Documentation.html - Located in the Documents directory of the current version of LSNM, it incorporates updated versions of **(1)** and **(2)**. 
 
-4. The LSNM Github Wiki page - Located at [[https://github.com/NIDCD/lsnm/wiki]], which incorporates updated versions of the the documents above.
+4. The LSNM Github Wiki page - Located at [[https://github.com/NIDCD/lsnm/wiki]], which incorporates updated versions of **(1)**, **(2)**, and **(3)**.
