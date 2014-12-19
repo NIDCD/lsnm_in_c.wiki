@@ -1,4 +1,4 @@
-LSNM makes use of an environment variable called **$LSNM** to locate the working directory for input/output of simulations, as well as for finding the executables. In order to run LSNM simulations on your Unix workstation, you will need to declare the value of **$LSNM** by adding the following two lines at the end of your **.bash_profile** (located in your home directory):
+LSNM makes use of an environment variable called **$LSNM** to locate the working directory for input/output of simulations, as well as for finding the executables. Prior to executing LSNM simulations on your Unix workstation or Mac, you will need to declare the value of **$LSNM** by adding the following two lines at the end of your **.bash_profile** (located in your home directory):
 
     LSNM=$HOME/location/of/LSNM/files
     export LSNM
