@@ -2,7 +2,7 @@
 
 ## Commands
 
-The following commands are available to design experimental trials:
+The following commands are available to define network nodes within a neural network:
 
 * SET: Creates a new network module.
 
