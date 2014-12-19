@@ -1,4 +1,4 @@
-Whereas the LSNM was written for Unix systems, it is possible to run LSNM on a Mac. You will need to rebuild all object files from source and recompile executables. Follow the next set of steps to accomplish that (tested on OS X Yosemite 10.10.1):
+It is possible to run LSNM on a Mac by rebuilding all object files from source and recompiling executables. Follow the next set of steps to accomplish that (tested on OS X Yosemite 10.10.1):
 
 1. Download LSNM to your Mac (see [[Downloading LSNM]]).
 2. Open a Mac terminal or X11 session.
