@@ -6,13 +6,13 @@ As mentioned in [[Basic LSNM commands]], **\<au*.s\>** files should include a de
 
 The following commands are available to define network nodes within a neural network:
 
-* SET: Creates a new network module.
+* **SET**: Creates a new network module.
 
-* \#INCLUDE: Reads specifications from external file.
+* **\#INCLUDE**: Reads specifications from external file.
 
-* RUN: Runs simulation for specific number of iterations. 
+* **RUN**: Runs simulation for specific number of iterations. 
 
-* CONNECT: Connects one module to the other by using the specified pattern of connections.
+* **CONNECT**: Connects one module to the other by using the specified pattern of connections.
 
 ### Object properties for the command **SET**
 
