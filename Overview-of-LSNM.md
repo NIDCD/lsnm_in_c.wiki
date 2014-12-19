@@ -10,15 +10,15 @@
 5.  The module for simulating TMS and PET/fMRI developed by Husain et al.
 6.  The long-duration auditory module developed by Ulloa et al.
 7.  The slight modification of the auditory module for investigating perceptual grouping.
-8.  The additions to the response module under development by Wen, Contreras-Vidal et al.
+8.  The additions to the response module developed by Wen et al.
 9.  The MEG simulation material developed by Horwitz (with some help from Huan Luo) and Feng Rong.
 
 ### Major Documents
 
 1.  Large-Scale Neural Modeling Manual – Written by Antonio Ulloa (and Fatima Husain) – Contains information about the visual and auditory model, with the focus on the latter.
 
-2.  The batch processing system developed by Theresa Long and modified by Brent Warner has documentation (Warner’s README file is the current standard).
+2.  Warner's README files for both auditory and visual simulations, documenting the batch processing system developed by Theresa Long and modified by Brent Warner.
 
-3.  There are a set of annotated programs and other files.  Annotations are in red font.  The key annotations are
-	batchrlc_au (for auditory; only a partial file)
-	batchrlcomb(for visual; only a partial file)
+3.  LSNM_Documentation.html - Located in the Documents directory of the current version of LSNM, it incorporates updated versions of **(1)** and **(2)**. 
+
+4. The LSNM Github Wiki page - Located at [[https://github.com/NIDCD/lsnm/wiki]], which incorporates updated versions of the the documents above.
