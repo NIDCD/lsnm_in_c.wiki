@@ -7,5 +7,4 @@ The first time you set that up you will need to force Unix to read the .bash_pro
 
     $ source .bash_profile
 
-
-You do not need to do that again (unless the directory location changes) because Unix will read the .bash_profile everytime you log in and upload the variables contained there into memory.
+You do not need to do that again (unless the directory location changes) because Unix will read the .bash_profile everytime you log in and upload the variables contained there into memory. However, note that the command **source** only works for the terminal on which you execute the command and not for terminals that were opened prior to executing the command **source**.
