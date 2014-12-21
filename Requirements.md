@@ -1,0 +1,1 @@
+You must have Unix/Linux in order to compile and use LSNM. The LSNM library has been tested on RedHat Linux and OS X Unix Terminal (OS X Yosemite 10.10.1).
