@@ -1,6 +1,10 @@
-[[Introduction|Home]]
+* About
 
-[[Overview of LSNM]]
+    * [[Introduction|Home]]
+
+    * [[Overview of LSNM]]
+
+* Installation
 
 [[Downloading LSNM]]
 
