@@ -17,11 +17,11 @@
 * [[Simulating a multi-trial, multi-subject auditory experiment]]
 
 **Tutorials**
-* [[Tutorial 1: Visual DMS simulation]]
-* [[Tutorial 2: Auditory DMS simulation]]
+* [[Visual DMS simulation]]
+* [[Auditory DMS simulation]]
 
 **Extras**
-* [[Appendix A: Useful Unix commands]]
-* [[Appendix B: Useful Git commands]]
-* [[Appendix C: List of netgen files]]
-* [[Appendix D: List of sim files]]
+* [[Useful Unix commands]]
+* [[Useful Git commands]]
+* [[List of netgen files]]
+* [[List of sim files]]
