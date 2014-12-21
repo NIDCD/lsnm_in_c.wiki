@@ -7,8 +7,8 @@
 **Getting Started**
 * [[Downloading]]
 * [[Building]]
-* [[Directory structure]]
 * [[Setting up]]
+* [[Directory structure]]
 
 **Essentials**
 * [[Basic LSNM commands]]
