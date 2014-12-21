@@ -1,4 +1,4 @@
-* About
+* **About**
 
     * [[Introduction|Home]]
 
@@ -16,7 +16,7 @@
 
     * [[Setting the path for LSNM]]
 
-* Essentials
+* **Essentials**
 
     * [[Basic LSNM commands]]
 
@@ -26,13 +26,13 @@
 
     * [[Simulating a multi-trial, multi-subject auditory experiment]]
 
-* Tutorials
+* **Tutorials**
 
     * [[Tutorial 1: Visual DMS simulation]]
 
     * [[Tutorial 2: Auditory DMS simulation]]
 
-* Extras
+* **Extras**
 
     * [[Appendix A: Useful Unix commands]]
 
