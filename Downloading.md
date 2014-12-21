@@ -16,4 +16,4 @@ LSNM can be **cloned** by using:
 
 If preferred, it is possible to use the linux GUI interface of _git_ called **gitk** (browsing files) and **git gui** (cloning and pushing files back to the online repository). However, please note that **gitk** and **git gui** are not included in all standard distributions of Unix/Linux.
 
- Please see [[Appendix B: Useful Git commands]] for a more detailed explanation of how to clone LSNM and push changes/updates to the central repository using the Unix/Linux **git** command.
+ Please see section [[Useful Git commands]] for a more detailed explanation of how to clone LSNM and push changes/updates to the central repository using the Unix/Linux **git** command.
