@@ -23,5 +23,5 @@
 **Extras**
 * [[Useful Unix commands]]
 * [[Useful Git commands]]
-* [[List of netgen files]]
-* [[List of sim files]]
+* [[Netgen source code files]]
+* [[Sim source code files]]
