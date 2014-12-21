@@ -8,7 +8,7 @@
 
     * [[Downloading LSNM]]
 
-    * [[Installing LSNM on MacOS]]
+    * [[Installing LSNM]]
 
     * [[LSNM directory structure]]
 
