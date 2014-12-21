@@ -1,6 +1,6 @@
 * **About**
 
-    * [[Public Domain Notice]]
+    * [[Disclaimer]]
 
     * [[Introduction|Home]]
 
