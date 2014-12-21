@@ -4,6 +4,8 @@
 
     * [[Overview of LSNM]]
 
+    * [[Requirements]]
+
 * Getting Started
 
     * [[Downloading LSNM]]
