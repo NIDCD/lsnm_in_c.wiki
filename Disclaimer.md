@@ -1,4 +1,6 @@
-PUBLIC DOMAIN NOTICE
+### PUBLIC DOMAIN NOTICE
+
+***
 
 National Institute on Deafness and Other Communication Disorders
 
@@ -22,3 +24,4 @@ purpose.
 Please cite the author in any work or product based on this 
 material.
 
+***
