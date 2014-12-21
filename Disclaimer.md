@@ -1,7 +1,5 @@
 ### PUBLIC DOMAIN NOTICE
 
----
-
 National Institute on Deafness and Other Communication Disorders
 
 This software/database is a "United States Government Work" 
@@ -23,5 +21,3 @@ purpose.
 
 Please cite the author in any work or product based on this 
 material.
-
----
