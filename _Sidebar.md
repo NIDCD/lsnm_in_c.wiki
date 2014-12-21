@@ -4,32 +4,38 @@
 
     * [[Overview of LSNM]]
 
-* Installation
+* Getting Started
 
-[[Downloading LSNM]]
+    * [[Downloading LSNM]]
 
-[[Installing LSNM on MacOS]]
+    * [[Installing LSNM on MacOS]]
 
-[[LSNM directory structure]]
+    * [[LSNM directory structure]]
 
-[[Setting the path for LSNM]]
+    * [[Setting the path for LSNM]]
 
-[[Basic LSNM commands]]
+* Essentials
 
-[[Setting up an LSNM network]]
+    * [[Basic LSNM commands]]
 
-[[Simulating a multi-trial, multi-subject visual experiment]]
+    * [[Setting up an LSNM network]]
 
-[[Simulating a multi-trial, multi-subject auditory experiment]]
+    * [[Simulating a multi-trial, multi-subject visual experiment]]
 
-[[Tutorial 1: Visual DMS simulation]]
+    * [[Simulating a multi-trial, multi-subject auditory experiment]]
 
-[[Tutorial 2: Auditory DMS simulation]]
+* Tutorials
 
-[[Appendix A: Useful Unix commands]]
+    * [[Tutorial 1: Visual DMS simulation]]
 
-[[Appendix B: Useful Git commands]]
+    * [[Tutorial 2: Auditory DMS simulation]]
 
-[[Appendix C: List of netgen files]]
+* Extras
 
-[[Appendix D: List of sim files]]
+    * [[Appendix A: Useful Unix commands]]
+
+    * [[Appendix B: Useful Git commands]]
+
+    * [[Appendix C: List of netgen files]]
+
+    * [[Appendix D: List of sim files]]
