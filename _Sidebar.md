@@ -1,5 +1,7 @@
 * **About**
 
+    * [[Public Domain Notice]]
+
     * [[Introduction|Home]]
 
     * [[Overview]]
