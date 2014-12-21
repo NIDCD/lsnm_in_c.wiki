@@ -1,12 +1,12 @@
 **About**
 
-    * [[Disclaimer]]
+* [[Disclaimer]]
 
-    * [[Introduction|Home]]
+* [[Introduction|Home]]
 
-    * [[Overview]]
+* [[Overview]]
 
-    * [[Requirements]]
+* [[Requirements]]
 
 * **Getting Started**
 
