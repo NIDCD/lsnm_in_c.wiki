@@ -6,7 +6,7 @@
 
     * [[Requirements]]
 
-* Getting Started
+* **Getting Started**
 
     * [[Downloading LSNM]]
 
