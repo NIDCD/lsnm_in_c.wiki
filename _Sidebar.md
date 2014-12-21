@@ -1,16 +1,13 @@
 **About**
 
 * [[Disclaimer]]
-
 * [[Introduction|Home]]
-
 * [[Overview]]
-
 * [[Requirements]]
 
-* **Getting Started**
+**Getting Started**
 
-    * [[Downloading LSNM]]
+* [[Downloading LSNM]]
 
     * [[Building LSNM]]
 
