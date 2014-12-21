@@ -2,7 +2,7 @@
 
     * [[Introduction|Home]]
 
-    * [[Overview of LSNM]]
+    * [[Overview]]
 
     * [[Requirements]]
 
