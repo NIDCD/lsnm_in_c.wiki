@@ -5,10 +5,10 @@
 * [[Requirements]]
 
 **Getting Started**
-* [[Downloading LSNM]]
-* [[Building LSNM]]
-* [[LSNM directory structure]]
-* [[Setting the path for LSNM]]
+* [[Downloading]]
+* [[Building]]
+* [[Directory structure]]
+* [[Setting up]]
 
 **Essentials**
 * [[Basic LSNM commands]]
