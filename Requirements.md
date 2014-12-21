@@ -1,1 +1,1 @@
-You must have Unix/Linux in order to compile and use LSNM. The LSNM library has been tested on RedHat Linux and OS X Unix Terminal (OS X Yosemite 10.10.1).
+You must have Unix/Linux in order to compile and use LSNM. The LSNM library has been tested on RedHat Enterprise Linux 6 and OS X Unix Terminal Emulator on OS X Yosemite 10.10.1.
