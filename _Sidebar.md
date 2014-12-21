@@ -12,7 +12,7 @@
 
     * [[Downloading LSNM]]
 
-    * [[Installing LSNM]]
+    * [[Building LSNM]]
 
     * [[LSNM directory structure]]
 
