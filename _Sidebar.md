@@ -11,8 +11,8 @@
 * [[Directory structure]]
 
 **Essentials**
-* [[Basic LSNM commands]]
-* [[Setting up an LSNM network]]
+* [[Basic commands]]
+* [[Setting up a network]]
 * [[Simulating a multi-trial, multi-subject visual experiment]]
 * [[Simulating a multi-trial, multi-subject auditory experiment]]
 
