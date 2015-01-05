@@ -3,4 +3,4 @@ In order to use the LSNM libraries you need to rebuild object files from source 
 1. Open a Terminal or X11 session.
 2. Initialize the environment variable **$LSNM** (see [[Setting up]]).
 3. Download the gcc compiler, if not already installed.
-4. Rebuild object files and executables in subdirectories **code**, **code/netgen**, and **code/sim** using makefiles provided.
+4. Rebuild object files and executables in subdirectories **code**, **code/netgen**, and **code/sim** using makefiles provided. 
