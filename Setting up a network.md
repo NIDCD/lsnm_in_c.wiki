@@ -168,7 +168,7 @@ The non-pointer values that make up this structure are as follows:
 
 The structure of each of the weights interconnecting the modules of the network (Pointer values are located at the right and non-pointer values are located at the left.) is illustrated below:
 
-![WeightStruct Structure](https://github.com/NIDCD/lsnm/blob/master/documents/weightStruct.jpg)
+[[Images/weightStruct.jpg]]
 
 The pointer values that make up this structure are as follows:
 
