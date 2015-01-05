@@ -60,7 +60,7 @@ The only parameter here is the number of iterations.
 The global data structure used in the programming of LSNM is
 illustrated below: 
 
-![Data Structure behind an LSNM network](https://github.com/NIDCD/lsnm/blob/master/documents/structure.jpg)
+[[Images/structure.jpg]]
 
 where NodeSet is a set of nodes that can be called a module. Initially, there is reserved space for up to max number of modules. Every module has its properties plus a pointer to the actual array of nodes that compose that structure. This nodes are of type NodeStruct and can be of different lengths (although in the current models this number is the same for all modules). Each node of the module contains its own specification plus pointers to the weights to which is connected, thereby affecting other nodes in any location of the network. WeightStruct is the data structure for a connection weight between two modules. Every connection weight contains its own set of specifications plus a pointer to the node to which it affects. 
 
@@ -68,7 +68,7 @@ Note: only the relevant functions are defined below.
 
 The structure of a module in the network (Pointer values are located at the right and non-pointer values are located at the left) is shown below:
 
-![NodeSet Structure](https://github.com/NIDCD/lsnm/blob/master/documents/nodeSet.jpg)
+[[Images/nodeSet.jpg]]
 
  The pointer values that make up this structure are as follows:
  
@@ -124,7 +124,7 @@ Every node of the structure described above is a structure of the type NodeStruc
 The figure below illustrates the structure of a node in each module of the network (Pointer values are located at the right and non-pointer values are located at the
   left.)
 
-![NodeStruct Structure](https://github.com/NIDCD/lsnm/blob/master/documents/nodeStruct.jpg)
+[[Images/nodeStruct.jpg]]
 
 The pointer values that make up this structure are as follows: 
 
