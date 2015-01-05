@@ -4,7 +4,7 @@ The LSNM central repository is located at GitHub (https://github.com/NIDCD/lsnm)
 
 The LSNM repository can be **downloaded** by navigating to <https://github.com/NIDCD/lsnm> on an internet browser and clicking on the button **Download ZIP** on the right sidebar
 
-Please note that if you download the ZIP file using an internet browser, you will have an isolated copy of the software and any changes you make to it will not be incorporated into the repository. On the other hand, if you clone the repository (as shown below) you will be able to "pull" changes made by others to the repository, as well as to "push" changes back to the repository.
+Please note that downloading the ZIP file will result in an isolated copy of the software and thus any changes made to it cannot be incorporated into the repository. Alternatively, cloning the repository (as shown below) will result in a branch of the repository and you will be able to (1) "pull" changes made by others to the repository, and  (2) "push" changes back to the repository.
 
 ### Cloning LSNM
 
