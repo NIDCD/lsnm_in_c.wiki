@@ -17,7 +17,7 @@
 
 1.  Large-Scale Neural Modeling Manual – Written by Antonio Ulloa (and Fatima Husain) – Contains information about the visual and auditory model, with the focus on the latter.
 
-2.  Warner's README files for both auditory and visual simulations, documenting the batch processing system developed by Theresa Long and modified by Brent Warner.
+2.  Brent Warner's README files for both auditory and visual simulations, documenting the batch processing system developed by Theresa Long and modified by Brent Warner.
 
 3.  LSNM_Documentation.html - Located in the Documents directory of the current version of LSNM, it incorporates documents **(1)** and **(2)**. 
 
