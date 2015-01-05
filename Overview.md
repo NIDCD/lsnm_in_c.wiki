@@ -1,17 +1,17 @@
 ### The large-scale modeling software consists of four main components:
 
-1.  The **visual model** developed by Tagamets and Horwitz.
-2.  The **auditory model** developed by Husain and Horwitz.
-3.  The **batch-processing** system developed by Long and Horwitz.
-4.  The **functional connectivity** modifications of (3) developed by Warner and Horwitz.
+1.  The **visual model** developed by Malle Tagamets and Barry Horwitz.
+2.  The **auditory model** developed by Fatima Husain and Barry Horwitz.
+3.  The **batch-processing** system developed by Theresa Long and Barry Horwitz.
+4.  The **functional connectivity** modifications of (3) developed by Brent Warner and Barry Horwitz.
 
 ### The following modules were not incorporated directly into this system:
 
-5.  The module for simulating TMS and PET/fMRI developed by Husain et al.
-6.  The long-duration auditory module developed by Ulloa et al.
+5.  The module for simulating TMS and PET/fMRI developed by Fatima Husain et al.
+6.  The long-duration auditory module developed by Antonio Ulloa et al.
 7.  The slight modification of the auditory module for investigating perceptual grouping.
-8.  The additions to the response module developed by Wen et al.
-9.  The MEG simulation material developed by Horwitz (with some help from Huan Luo) and Feng Rong.
+8.  The additions to the response module developed by Shihua Wen et al.
+9.  The MEG simulation material developed by Barry Horwitz (with some help from Huan Luo) and Feng Rong.
 
 ### Major Documents
 
