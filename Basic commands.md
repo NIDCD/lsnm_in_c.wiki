@@ -4,7 +4,7 @@ Generally speaking, there are two executables used in LSNM: **netgen** (and its 
  
 SYNOPSIS: **netgen** *.ws
 
-DESCRIPTION: For the given **\*.ws** file, specifying the connecting weights from brain region A to brain region B, it generates a weights file **\*.w**, specifying each individual connecting weight among elements of two brain regions. Batch processing can be used to execute **netgen** on several files at once (i.e., batch processing). 
+DESCRIPTION: For the given **\*.ws** file, describing the connecting weights from brain region A to brain region B, it generates a weights file **\*.w**, specifying each individual connecting weight from A to B. Batch processing can be used to execute **netgen** on several files at once (i.e., batch processing). 
 
 ### Sim
  
