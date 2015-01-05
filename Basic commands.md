@@ -14,6 +14,6 @@ DESCRIPTION: Given a description of neural network nodes (i.e., brain regions), 
 
 The process of network generation and single-trial simulation for a neural network model is schematized below:
 
-![Anatomy of a simulated trial](https://github.com/NIDCD/lsnm/blob/master/documents/lsnm.jpg)
+[[Images/lsnm.jpg]]
 
 Starting at the bottom of the figure, the first step in the process is running a batch file called **mkweights**, which executes **netgen** on each of the connecting weight files **<*.ws>**. When **mkweights** finishes its execution, we end up with a number of **\*.w** files, one for each pair of network nodes that are connected together. The file **ausimweightlist.txt**, which is put together manually, contains a list of all **\*.w** files. The file **au*.rs** (with extension **\*.rsb** for batch simulations) contains a script of the experimental timeline for a single experimental trial, and makes calls to **\*.inp** files, which contain a description of experimental stimuli, and **\*.s** files, which contain short simulation events, such as resetting the network or regulating attention levels. Near the top of the figure, the command **sim** takes as input a file of format **\<au\*.s>**, which includes: (1) a definition of each node in the neural network, (2) references to the files **au\*.rs** (or **\*.rsb**), containing the experimental timeline, and (3) **ausimweightlist.txt**, containing a list of all connecting weights in the network. The **sim** command produces output files **au\*.out**, one for each brain region simulated.
