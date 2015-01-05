@@ -10,7 +10,7 @@ Please note that downloading the ZIP file will result in an isolated copy of the
 
 LSNM can be **cloned** by using:
 
-* the text-based command "git", included in Unix/Linux, or 
+* the text-based command "git", availble on Unix/Linux standard distributions, or 
 * the Mac Github app (downloadable from https://mac.github.com), or 
 * the Windows GitHub application (downloadable from https://windows.github.com). 
 
