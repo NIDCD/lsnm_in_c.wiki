@@ -1,4 +1,6 @@
-The following tutorial will show you how to install LSNM and perform an auditory Delayed Match-to-Sample (DMS) simulation.
+The following tutorial will show you how to install LSNM and perform an auditory Delayed Match-to-Sample (DMS) simulation. As shown in the figure below, the DMS experiment to be simulated consists of an auditory stimulus (**S1**) being presented to a subject, followed by a delay period during which time no stimulus is presented. At the end of the delay period, a second auditory stimulus (**S2**) is presented to the subject, and the subject must respond whether **S1** and **S2** match (**Response**).
+
+[[Images/DMS_task.png]]
 
 NOTE: If you already have a working copy of LSNM, go directly to **STEP 2**
 
