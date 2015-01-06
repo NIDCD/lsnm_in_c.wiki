@@ -1,4 +1,4 @@
-The following tutorial will show you how to install LSNM and perform a visual Delayed Match-to-Sample (DMS) simulation. As shown in the figure below, the DMS experiment to be simulated consists of a visual stimulus (**S1**) being presented to a subject, followed by a delay period during which time no stimulus is presented. At the end of the delay period, a second visual stimulus (**S2**) is presented to the subject, after which the subject must respond whether S1 and S2 match (**Response**).
+The following tutorial will show you how to install LSNM and perform a visual Delayed Match-to-Sample (DMS) simulation. As shown in the figure below, the DMS experiment to be simulated consists of a visual stimulus (**S1**) being presented to a subject, followed by a delay period during which time no stimulus is presented. At the end of the delay period, a second visual stimulus (**S2**) is presented to the subject, after which the subject must respond whether S1 and S2 are the same or different (**Response**).
 
 [[Images/DMS_task.png]]
 
