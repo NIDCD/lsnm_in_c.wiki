@@ -98,4 +98,4 @@ The following basic commands are useful to keep track of changes to the LSNM sof
 
 The following is an example screenshot of the gitk application, which allows you to visulalize the history of changes/updates to the LSNM directory:
 
-[[gitk.jpg]]
+[[Images/gitk.jpg]]
