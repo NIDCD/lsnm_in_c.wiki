@@ -4,11 +4,11 @@ The following tutorial will show you how to install LSNM and perform a visual De
 
 In this tutorial we will make use of three input files:
 
-[[Image/visual_stimuli_1]]
+[[Image/visual_stimuli_1.png]]
 
-[[Image/visual_stimuli_2]]
+[[Image/visual_stimuli_2.png]]
 
-[[Image/visual_stimuli_3]]
+[[Image/visual_stimuli_3.png]]
 
 NOTE: If you already have a working copy of LSNM, go directly to **STEP 2**
 
