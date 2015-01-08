@@ -2,6 +2,21 @@ The following tutorial will show you how to install LSNM and perform an auditory
 
 [[Images/DMS_task.png]]
 
+Because the input module to our auditory neural network (**MGN**) is composed of 81 units in the form of a 9x9 matrix, we need to organize our auditory inputs in a 9x9 grid. We will initialize the units of our grid to zero and, in order to turn on selected units within the grid, we will assigning values of 0.92 to those units. For this tutorial, we will make use of the following three input files, all of them arranged in 9x9 grids and located in the directory **$LSNM/inputs**:
+
+* **input1.inp**
+[[Images/auditory_stimuli_1.png]]
+
+* **input2.inp**
+[[Images/auditory_stimuli_2.png]]
+
+* **input3.inp**
+[[Images/auditory_stimuli_3.png]]
+
+We will simulate three trials by making use of three script files: **pethi1.s**, **pethi2.s**, and **pethi3.s**. Those files are located within the directory **$LSNM** and they define the modules of the neural network as well as make reference to their respective connecting weight files and experimental script files. You can go ahead and visually inspect **pethi1.s**, **pethi2.s**, and **pethi3.s**: You will notice how each individual module of the neural network is defined as a 9x9 rectangle. The experimental script files that **pethi1.s**, **pethi2.s**, and **pethi3.s** refer to are, respectively, **auseq1.rsb**, **auseq2.rsb**, and **auseq3.rsb** (located in **$LSNM/inputs**). Our first experimental trial, defined in **auseq1.rsb**, uses **input1.s** as both first stimulus and second stimulus, so we are expecting to get a match as a response at the end of trial 1. Our second trial, defined in **auseq2.rsb**, uses **input2.inp** as first stimulus and **input1.inp** as second stimulus, so we are clearly expecting a mismatch as a response at the end of trial 2. Finally, our third trial, defined in **auseq3.rsb**, uses **input3** as both first and second stimulus, so we do expect a match at the end of trial 3. Now, please go ahead and visually inspect **auseq1.rsb**, **auseq2.rsb**, and **auseq3.rsb**: You will notice the command **Run** being used with a number following it. The command **Run** executes **n** number of time steps with the currently defined neural network and for the visual model we are assuming that one second of real time corresponds roughly to 200 simulation time steps.
+
+In this tutorial, we will simulate one single subject and three experimental trials. Please inspect the file **mkbatchb.in**, located in **$LSNM/code**, that defines the simulation parameters used in this tutorial.
+
 NOTE: If you already have a working copy of LSNM, go directly to **STEP 2**
 
 
