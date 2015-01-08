@@ -2,12 +2,15 @@ The following tutorial will show you how to install LSNM and perform a visual De
 
 [[Images/DMS_task.png]]
 
-In this tutorial we will make use of three input files:
+In this tutorial we will make use of the following three input files, all of them located in the directory **$LSNM/inputs**:
 
+**input1.inp**
 [[Images/visual_stimuli_1.png]]
 
+**input2.inp**
 [[Images/visual_stimuli_2.png]]
 
+**input3.inp**
 [[Images/visual_stimuli_3.png]]
 
 NOTE: If you already have a working copy of LSNM, go directly to **STEP 2**
