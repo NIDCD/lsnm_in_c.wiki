@@ -13,7 +13,7 @@ Because the input module to our visual neural network (**LGN**) is composed of 8
 * **input3.inp**
 [[Images/visual_stimuli_3.png]]
 
-We will simulate three trials by making use of three script files: **pethi1.s**, pethi2.s**, and **pethi3.s**. Those files are located within the directory **$LSNM** and they define the modules of the neural network as well as make reference to their respective connecting weight files and experimental script files. The experimental script files that **pethi1.s**, **pethi2.s**, and **pethi3.s** refer to are, respectively, **pethi1.rsb**, **pethi2.rsb**, and **pethi3.rsb** (located in **$LSNM/inputs**).
+We will simulate three trials by making use of three script files: **pethi1.s**, **pethi2.s**, and **pethi3.s**. Those files are located within the directory **$LSNM** and they define the modules of the neural network as well as make reference to their respective connecting weight files and experimental script files. The experimental script files that **pethi1.s**, **pethi2.s**, and **pethi3.s** refer to are, respectively, **pethi1.rsb**, **pethi2.rsb**, and **pethi3.rsb** (located in **$LSNM/inputs**).
 
 NOTE: If you already have a working copy of LSNM, go directly to **STEP 2**
 
