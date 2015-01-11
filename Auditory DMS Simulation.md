@@ -6,7 +6,7 @@ Because the input module to our auditory neural network (**MGN**) is composed of
 
 * **bothtc1.inp** and **tc1_noise2.inp**, both of them describing the same tonal contour but with different input being concurrently perceived by a hypothetical "left brain hemisphere"
 
-[[images/auditory_stimuli.png]]
+[[Images/visual_stimuli_1.png]]
 
 * **bothtc2.inp** and **tc2_noise5.inp**, both of them describing with the same tonal contour but with different input being concurrently perceived by a hypothetical "left brain hemisphere"
 
