@@ -2,11 +2,13 @@ The following tutorial will show you how to install LSNM and perform an auditory
 
 [[Images/DMS_task.png]]
 
-Because the input module to our auditory neural network (**MGN**) is composed of 81 units in the form of a vector that changes through time, we need to organize our auditory inputs that way. We will initialize the units of our vector to zero and, in order to turn on selected units within the vector at specific times, we will assign values of 1.0 to those units. For this tutorial, we will make use of the following five input files, all of them arranged in vectors of 81 elements describing auditory tonal contours lasting 70 time steps (roughly 350 milliseconds) and located in the directory **$LSNM/inputs**:
-
-* **bothtc1.inp** and **tc1_noise2.inp**, both of them describing the same tonal contour but with different input being concurrently perceived by a hypothetical "left brain hemisphere"
+Because the input module to our auditory neural network (**MGN**) is composed of 81 units in the form of a vector that changes through time, we need to organize our auditory inputs that way. We will initialize the units of our vector to zero and, in order to turn on selected units within the vector at specific times, we will assign values of 1.0 to those units. We will use tonal contours that look like the following:
 
 [[Images/auditory_stimuli.png]]
+
+For this tutorial, we will make use of the following five input files, all of them arranged in vectors of 81 elements describing auditory tonal contours lasting 70 time steps (roughly 350 milliseconds) and located in the directory **$LSNM/inputs**:
+
+* **bothtc1.inp** and **tc1_noise2.inp**, both of them describing the same tonal contour but with different input being concurrently perceived by a hypothetical "left brain hemisphere"
 
 * **bothtc2.inp** and **tc2_noise5.inp**, both of them describing with the same tonal contour but with different input being concurrently perceived by a hypothetical "left brain hemisphere"
 
