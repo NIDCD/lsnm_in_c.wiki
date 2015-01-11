@@ -8,10 +8,8 @@ Because the input module to our auditory neural network (**MGN**) is composed of
 [[Images/auditory_stimuli_1.png]]
 
 * **bothtc2.inp** and **tc2_noise5.inp**, both of them describing with the same tonal contour but with different input being concurrently perceived by a hypothetical "left brain hemisphere"
-[[Images/auditory_stimuli_2.png]]
 
 * **bothtc3.inp**
-[[Images/auditory_stimuli_3.png]]
 
 We will simulate three trials by making use of three script files: **auseq1.s**, **auseq2.s**, and **auseq3.s**. Those files are located within the directory **$LSNM** and they define the modules of the neural network as well as make reference to their respective connecting weight files and experimental script files. You can go ahead and visually inspect **auseq1.s**, **auseq2.s**, and **auseq3.s**: You will notice how each individual module of the neural network is defined as a vector of 81 elements. The experimental script files that **auseq1.s**, **auseq2.s**, and **auseq3.s** refer to are, respectively, **auseq1.rsb**, **auseq2.rsb**, and **auseq3.rsb** (located in **$LSNM/inputs**). Our first experimental trial, defined in **auseq1.rsb**, uses **bothtc1.inp** as first stimulus and **tc1_noise2.inp** as second stimulus (same stimulus but with different noise profile), so we are expecting to get a match as a response at the end of trial 1. Our second trial, defined in **auseq2.rsb**, uses **bothtc3.inp** as first stimulus and **tc2_noise5.inp** as second stimulus, so we are clearly expecting a mismatch as a response at the end of trial 2. Finally, our third trial, defined in **auseq3.rsb**, uses **bothtc3.inp** as both first and second stimulus, so we do expect a match at the end of trial 3. Now, please go ahead and visually inspect **auseq1.rsb**, **auseq2.rsb**, and **auseq3.rsb**: You will notice the command **Run** being used with a number following it. The command **Run** executes **n** number of time steps with the currently defined neural network and for the auditory model we are assuming that one second of real time corresponds roughly to 200 simulation time steps.
 
