@@ -2,6 +2,21 @@ The following tutorial will show you how to install LSNM and perform an auditory
 
 [[Images/DMS_task.png]]
 
+Because the input module to our auditory neural network (**MGN**) is composed of 81 units in the form of a vector that changes through time, we need to organize our auditory inputs that way. We will initialize the units of our vector to zero and, in order to turn on selected units within the vector at specific times, we will assign values of 1.0 to those units. For this tutorial, we will make use of the following five input files, all of them arranged in vectors of 81 elements describing auditory tonal contours lasting 70 time steps (roughly 350 milliseconds) and located in the directory **$LSNM/inputs**:
+
+* **bothtc1.inp** and **tc1_noise2.inp**, both of them describing the same tonal contour but with different input being concurrently perceived by a hypothetical "left brain hemisphere"
+[[Images/auditory_stimuli_1.png]]
+
+* **bothtc2.inp** and **tc2_noise5.inp**, both of them describing with the same tonal contour but with different input being concurrently perceived by a hypothetical "left brain hemisphere"
+[[Images/auditory_stimuli_2.png]]
+
+* **bothtc3.inp**
+[[Images/auditory_stimuli_3.png]]
+
+We will simulate three trials by making use of three script files: **auseq1.s**, **auseq2.s**, and **auseq3.s**. Those files are located within the directory **$LSNM** and they define the modules of the neural network as well as make reference to their respective connecting weight files and experimental script files. You can go ahead and visually inspect **auseq1.s**, **auseq2.s**, and **auseq3.s**: You will notice how each individual module of the neural network is defined as a vector of 81 elements. The experimental script files that **auseq1.s**, **auseq2.s**, and **auseq3.s** refer to are, respectively, **auseq1.rsb**, **auseq2.rsb**, and **auseq3.rsb** (located in **$LSNM/inputs**). Our first experimental trial, defined in **auseq1.rsb**, uses **bothtc1.inp** as first stimulus and **tc1_noise2.inp** as second stimulus (same stimulus but with different noise profile), so we are expecting to get a match as a response at the end of trial 1. Our second trial, defined in **auseq2.rsb**, uses **bothtc3.inp** as first stimulus and **tc2_noise5.inp** as second stimulus, so we are clearly expecting a mismatch as a response at the end of trial 2. Finally, our third trial, defined in **auseq3.rsb**, uses **bothtc3.inp** as both first and second stimulus, so we do expect a match at the end of trial 3. Now, please go ahead and visually inspect **auseq1.rsb**, **auseq2.rsb**, and **auseq3.rsb**: You will notice the command **Run** being used with a number following it. The command **Run** executes **n** number of time steps with the currently defined neural network and for the auditory model we are assuming that one second of real time corresponds roughly to 200 simulation time steps.
+
+In this tutorial, we will simulate one single subject and three experimental trials. Please inspect the file **mkbatchb_au.in**, located in **$LSNM/code**, that defines the simulation parameters used in this tutorial.
+
 NOTE: If you already have a working copy of LSNM, go directly to **STEP 2**
 
 

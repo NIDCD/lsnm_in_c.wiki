@@ -1,6 +1,21 @@
-The following tutorial will show you how to install LSNM and perform a visual Delayed Match-to-Sample (DMS) simulation. As shown in the figure below, the DMS experiment to be simulated consists of a visual stimulus (**S1**) being presented to a subject, followed by a delay period during which time no stimulus is presented. At the end of the delay period, a second visual stimulus (**S2**) is presented to the subject, after which the subject must respond whether S1 and S2 are the same or different (**Response**).
+The following tutorial will show you how to install LSNM and perform a visual Delayed Match-to-Sample (DMS) simulation, similar to the one described in [Horwitz et al, 2005] (http://www.ncbi.nlm.nih.gov/pubmed/16087450). As shown in the figure below, the DMS experiment to be simulated consists of a visual stimulus (**S1**) being presented to a subject, followed by a delay period during which time no stimulus is presented. At the end of the delay period, a second visual stimulus (**S2**) is presented to the subject, after which the subject must respond whether S1 and S2 are the same or different (**Response**).
 
 [[Images/DMS_task.png]]
+
+Because the input module to our visual neural network (**LGN**) is composed of 81 units in the form of a 9x9 matrix, we need to organize our visual inputs in a 9x9 grid. We will initialize the units of our grid to zero and, in order to turn on selected units within the grid, we will assigning values of 0.92 to those units. For this tutorial, we will make use of the following three input files, all of them arranged in 9x9 grids and located in the directory **$LSNM/inputs**:
+
+* **input1.inp**
+[[Images/visual_stimuli_1.png]]
+
+* **input2.inp**
+[[Images/visual_stimuli_2.png]]
+
+* **input3.inp**
+[[Images/visual_stimuli_3.png]]
+
+We will simulate three trials by making use of three script files: **pethi1.s**, **pethi2.s**, and **pethi3.s**. Those files are located within the directory **$LSNM** and they define the modules of the neural network as well as make reference to their respective connecting weight files and experimental script files. You can go ahead and visually inspect **pethi1.s**, **pethi2.s**, and **pethi3.s**: You will notice how each individual module of the neural network is defined as a 9x9 rectangle. The experimental script files that **pethi1.s**, **pethi2.s**, and **pethi3.s** refer to are, respectively, **pethi1.rsb**, **pethi2.rsb**, and **pethi3.rsb** (located in **$LSNM/inputs**). Our first experimental trial, defined in **pethi1.rsb**, uses **input1.inp** as both first stimulus and second stimulus, so we are expecting to get a match as a response at the end of trial 1. Our second trial, defined in **pethi2.rsb**, uses **input2.inp** as first stimulus and **input1.inp** as second stimulus, so we are clearly expecting a mismatch as a response at the end of trial 2. Finally, our third trial, defined in **pethi3.rsb**, uses **input3.inp** as both first and second stimulus, so we do expect a match at the end of trial 3. Now, please go ahead and visually inspect **pethi1.rsb**, **pethi2.rsb**, and **pethi3.rsb**: You will notice the command **Run** being used with a number following it. The command **Run** executes **n** number of time steps with the currently defined neural network and for the visual model we are assuming that one second of real time corresponds roughly to 200 simulation time steps.
+
+In this tutorial, we will simulate one single subject and three experimental trials. Please inspect the file **mkbatchb.in**, located in **$LSNM/code**, that defines the simulation parameters used in this tutorial.
 
 NOTE: If you already have a working copy of LSNM, go directly to **STEP 2**
 
