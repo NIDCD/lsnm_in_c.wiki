@@ -1,4 +1,4 @@
-Programs used by **sim** are in C++, and they are:
+The source code used by **sim** was written in C++, and they are:
 
 * unixmain.cc: Main **sim** interface
 * win.cc: Functions specific to unix
@@ -14,7 +14,7 @@ Programs used by **sim** are in C++, and they are:
 * simulate.cc: Executes network simulation
 * writeout.cc: Writes out output data in MATLAB format, including PET calculations.
 
-The following headers are necessary to run the cc programs:
+Additionally, the following header files are needed to run the cc programs:
 * win.h: Definitions specific to unix
 * simdefs.h
 * classdef.h
@@ -23,5 +23,4 @@ The following headers are necessary to run the cc programs:
 * simproto.h
 * simdecls.h
 
-A makefile is used to generate the executable **sim**:
-* makefile
+Finally, a makefile has been made available to rebuild the executable **sim**.
