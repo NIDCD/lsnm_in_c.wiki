@@ -1,3 +1,5 @@
+Below you can find a set of **git** commands that are relevant to maintaining the LSNM repository. For a more detailed description of **git**, please consult Scott Chacon's [Pro Git Book](http://git-scm.com/book/en/v2).  
+
 ### How to grab a copy of the LSNM repository using linux git
 
 The following command downloads a copy of the LSNM repository to your local system (a.k.a "cloning a repository"):
