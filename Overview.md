@@ -7,11 +7,11 @@
 
 ### The following modules were not incorporated directly into this system:
 
-5.  The module for simulating TMS and PET/fMRI developed by Fatima Husain et al.
-6.  The long-duration auditory module developed by Antonio Ulloa et al.
-7.  The slight modification of the auditory module for investigating perceptual grouping.
-8.  The additions to the response module developed by Shihua Wen et al.
-9.  The MEG simulation material developed by Barry Horwitz (with some help from Huan Luo) and Feng Rong.
+5.  The module for simulating **TMS** and **PET/fMRI** developed by Fatima Husain et al.
+6.  The **long-duration auditory module** developed by Antonio Ulloa et al.
+7.  The slight modification of the auditory module for investigating **perceptual grouping**.
+8.  The additions to the **response module** developed by Shihua Wen et al.
+9.  The **MEG simulation** material developed by Barry Horwitz (with some help from Huan Luo) and Feng Rong.
 
 ### Major Documents
 
