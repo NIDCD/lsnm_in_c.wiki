@@ -1,3 +1,5 @@
+Below you will find a list of the most useful commands when using LSNM in a Unix/Linux workstation. Please note that they are not meant to be exhaustive and that some of them apply only if you are located within the NIH computer network.
+
 How to tar and zip a directory prior to copying or transferring:
 
     $ tar -cvzf file_name.tar.gz directory_name
