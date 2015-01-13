@@ -1,12 +1,12 @@
 Below you will find a set of **Git** commands that are relevant to maintaining the LSNM GitHub repository. For a more detailed description of the commands listed below, please consult Scott Chacon's [Pro Git Book](http://git-scm.com/book/en/v2).  
 
-### How to grab a copy of the LSNM repository using linux git
+### How to grab a copy of the LSNM repository using command line Git
 
 The following command downloads a copy of the LSNM repository to your local system (a.k.a "cloning a repository"):
 
     $ git clone https://github.com/NIDCD/lsnm.git
 
-Please note that there previous command will create a directory called "lsnm" in your current directory so any other directory previously named "lsnm" and located in the same directory might (will) be overwritten!
+Please note that the previous command will create a directory called "lsnm" in your current directory so any other directory previously named "lsnm" and located in the same directory might (will) be overwritten!
 
 ### How to retrieve new work done by other people from the repository:
 
