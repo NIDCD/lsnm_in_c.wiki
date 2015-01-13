@@ -1,4 +1,4 @@
-Below you can find a set of **git** commands that are relevant to maintaining the LSNM repository. For a more detailed description of **git**, please consult Scott Chacon's [Pro Git Book](http://git-scm.com/book/en/v2).  
+Below you will find a set of **git** commands that are relevant to maintaining the LSNM GitHub repository. For a more detailed description of **Git** and **GitHub**, please consult Scott Chacon's [Pro Git Book](http://git-scm.com/book/en/v2).  
 
 ### How to grab a copy of the LSNM repository using linux git
 
