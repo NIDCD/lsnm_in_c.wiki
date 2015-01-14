@@ -47,4 +47,4 @@ No, you only need to have access to the **GNU CC** compiler, that comes with any
 
 <a name="new"></a>
 ### Can I build my own neural network models using LSNM?
-Yes. Even though two models are provided in the repository, auditory and visual models, you can create a new model from scratch or modify the existing ones by using the source code provided and makefiles provided in **$LSNM/code**.
+Yes. Even though two models are provided in the repository, auditory and visual models, you can create a new model from scratch or modify the existing ones by using the source code and makefiles provided in **$LSNM/auditory/code** and **$LSNM/visual/code**.
