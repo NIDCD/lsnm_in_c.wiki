@@ -15,6 +15,7 @@
 * [[Setting up a network]]
 * [[Simulating a multi-trial, multi-subject visual experiment]]
 * [[Simulating a multi-trial, multi-subject auditory experiment]]
+* [[FAQs]]
 
 **Tutorials**
 * [[Visual DMS simulation]]
