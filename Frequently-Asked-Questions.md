@@ -17,9 +17,9 @@ The directory where the output files are written to is specified on the first li
 The brain regions that are part of a neural network are defined in the input files with extension **.s** located in the **$LSNM** directory. For example, in the visual model you will see file names such as **pethi1.s**, **pethi2.s**, and **pethi3.s**. In the auditory model you can see that file names such as **auseq1.s**, **auseq2.s**, and **auseq3.s**. It is in those files that the modules of the neural network are defined. You can go ahead and directly edit those files to make modifications. Please refer to section [[Setting up a network]] for a detailed explanation of the parameters of a neural network module.
 
 <a name="mac"></a>
-## Can I run the simulations on my Mac?
+### Can I run the simulations on my Mac?
 The code has been modified to be compatible with the Unix used by Mac OS. So, yes, you can go ahead and rebuild the object files and executables by using the makefiles provided.
 
 <a name="unabletofind"></a>
-## Why is the batch script unable to find input files it needs to run a simulation?
+### Why is the batch script unable to find input files it needs to run a simulation?
 You might have forgotten to initialize the environment variable **$LSNM**, which tells LSNM where in your home directory the software is located. Please find a detailed explanation of how to set up the environment variable **$LSNM** in [[Setting up]].
