@@ -7,6 +7,7 @@
 * [I have successfully performed a delayed match-to-sample simulation using LSNM and I am able to see the raw output files; however, I don't see a file anywhere that indicates the number of matches or mismatches found. Why is this?](#matches)
 * [How can I convert the raw output files into simulated PET or fMRI BOLD signal?](#petbold)
 * [Do I need to have Matlab to run the simulations?](#matlab)
+* [Can I build my own neural network models using LSNM?](#new)
 
 <a name="weights"></a>
 ### How do I change the connecting weights among simulated brain regions?
@@ -43,3 +44,7 @@ Look in the directory **$LSNM/visual/code/postprocessing** (for the visual model
 <a name="matlab"></a>
 ### Do I need to have Matlab to run the simulations?
 No, you only need to have access to the **GNU CC** compiler, that comes with any standard distribution of Unix/Linux. However, you do need to have Matlab in order to convert output files into simulated neuroimaging output and to plot output files.
+
+<a name"new"></a>
+### Can I build my own neural network models using LSNM?
+Yes. Even though two models are provided in the repository, auditory and visual models, you can create a new model from scratch or modify the existing ones by using the source code provided and makefiles provided in **$LSNM/code**.
