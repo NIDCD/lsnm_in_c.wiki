@@ -15,7 +15,7 @@
 
 ### Major Documents
 
-1.  [Large-Scale Neural Modeling Manual](LSNM_1.0_Manual.pdf) – Written by Antonio Ulloa (and Fatima Husain), it contains information about the visual and auditory model, with the focus on the latter.
+1.  [Large-Scale Neural Modeling Manual](https://github.com/NIDCD/lsnm/blob/master/documents/LSNM_1.0_Manual.pdf) – Written by Antonio Ulloa (and Fatima Husain), it contains information about the visual and auditory model, with the focus on the latter.
 
 2.  Brent Warner's README files for both [auditory](https://github.com/NIDCD/lsnm/blob/master/auditory/README) and [visual](https://github.com/NIDCD/lsnm/blob/master/visual/README) simulations, documenting the batch processing system developed by Theresa Long and modified by Brent Warner.
 
