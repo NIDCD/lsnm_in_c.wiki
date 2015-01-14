@@ -4,6 +4,7 @@
 * [Can I run the simulations on my Mac?](#mac)
 * [Why is the batch script unable to find input files it needs to run a simulation?](#unabletofind)
 * [Can I run the simulations on my PC?](#pc)
+* [I have successfully performed a delayed match-to-sample simulation using LSNM and I am able to see the raw output files; however, I don't see a file anywhere that indicates the number of matches or mismatches found. Why is this?](#matches)
 
 <a name="weights"></a>
 ### How do I change the connecting weights among simulated brain regions?
@@ -28,3 +29,7 @@ You might have forgotten to initialize the environment variable **$LSNM**, which
 <a name="pc"></a>
 ### Can I run the simulations on my PC?
 You can certainly try it, if you are able to find an adequate Unix/Linux emulator and the corresponding GNU CC compiler for the PC. So far, we have not tried to rebuild the LSNM source code on a PC.
+
+<a name="matches"></a>
+### I have successfully performed a delayed match-to-sample simulation using LSNM and I am able to see the raw output files; however, I don't see a file anywhere that indicates the number of matches or mismatches found. Why is this?
+We have not written code to determine the number of matches or mismatches found at the end of a batch of trials. We do have a matlab script, **decision.m**, located in the directory **$LSNM/auditory/code/postprocessing**, that counts the number of neurons in a given area that fire above a predetermined threshold during the response phase of a single trial. 
