@@ -21,4 +21,4 @@
 
 3.  [LSNM_Documentation.html](https://github.com/NIDCD/lsnm/blob/master/documents/LSNM_Documentation.html) - Compiled and updated by Antonio Ulloa, it includes major elements of **(1)** and **(2)**. 
 
-4. The LSNM Github Wiki page - Located at [[https://github.com/NIDCD/lsnm/wiki]], which incorporates updated versions of documents **(1)**, **(2)**, and **(3)**.
+4. [The LSNM Github Wiki page](https://github.com/NIDCD/lsnm/wiki) - which incorporates updated versions of documents **(1)**, **(2)**, and **(3)**.
