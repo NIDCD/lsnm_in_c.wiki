@@ -32,4 +32,4 @@ You can certainly try it, if you are able to find an adequate Unix/Linux emulato
 
 <a name="matches"></a>
 ### I have successfully performed a delayed match-to-sample simulation using LSNM and I am able to see the raw output files; however, I don't see a file anywhere that indicates the number of matches or mismatches found. Why is this?
-We have not written code to determine the number of matches or mismatches found at the end of a batch of trials. We do have a matlab script, **decision.m**, located in the directory **$LSNM/auditory/code/postprocessing**, that counts the number of neurons in a given area that fire above a predetermined threshold during the response phase of a single trial. 
+We have not written code to determine the number of matches or mismatches found at the end of a batch of trials. However, there is a matlab script, **decision.m**, located in the directory **$LSNM/auditory/code/postprocessing**, that counts the number of neurons in a given area that fire above a predetermined threshold during the response phase of a single trial. 
