@@ -25,6 +25,6 @@ The code has been modified to be compatible with the Unix used by Mac OS. So, ye
 ### Why is the batch script unable to find input files it needs to run a simulation?
 You might have forgotten to initialize the environment variable **$LSNM**, which tells LSNM where in your home directory the software is located. Please find a detailed explanation of how to set up the environment variable **$LSNM** in [[Setting up]].
 
-<a name="pc></a>
+<a name="pc"></a>
 ### Can I run the simulations on my PC?
-You can certainly try, if yo are able to find an adequate Unix/Linux emulator and the corresponding GNU CC compiler. We have not tried so far to rebuild the source code on a PC.
+You can certainly try, if yo are able to find an adequate Unix/Linux emulator and the corresponding GNU CC compiler. So far we have not tried to rebuild the LSNM source code on a PC.
