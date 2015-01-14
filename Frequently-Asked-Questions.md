@@ -22,4 +22,4 @@ The code has been modified to be compatible with the Unix used by Mac OS. So, ye
 
 <a name="unabletofind"></a>
 ## Why is the batch script unable to find input files it needs to run a simulation?
-You might have forgotten to set the environment variable **$LSNM$$, which tells LSNM where in your home directory the software is located. Please find a detailed explanation of how to setup the environment variable **$LSNM** in [[Setting up]].
+You might have forgotten to initialize the environment variable **$LSNM**, which tells LSNM where in your home directory the software is located. Please find a detailed explanation of how to setup the environment variable **$LSNM** in [[Setting up]].
