@@ -27,4 +27,4 @@ You might have forgotten to initialize the environment variable **$LSNM**, which
 
 <a name="pc"></a>
 ### Can I run the simulations on my PC?
-You can certainly try, if yo are able to find an adequate Unix/Linux emulator and the corresponding GNU CC compiler. So far we have not tried to rebuild the LSNM source code on a PC.
+You can certainly try it, if you are able to find an adequate Unix/Linux emulator and the corresponding GNU CC compiler for the PC. So far, we have not tried to rebuild the LSNM source code on a PC.
