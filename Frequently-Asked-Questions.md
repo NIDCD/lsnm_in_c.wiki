@@ -1,6 +1,7 @@
 * [How do I change the connecting weights among simulated brain regions?](#weights)
 * [Where is the output of my simulations?](#output)
 * [How do I add/remove brain regions from my neural network?](#regions)
+* [Can I run the simulations on my Mac?](#mac)
 
 <a name="weights"></a>
 ### How do I change the connecting weights among simulated brain regions?
@@ -13,3 +14,7 @@ The directory where the output files are written to is specified on the first li
 <a name="regions"></a>
 ### How do I add/remove brain regions from my neural network?
 The brain regions that are part of a neural network are defined in the input files with extension **.s** located in the **$LSNM** directory. For example, in the visual model you will see file names such as **pethi1.s**, **pethi2.s**, and **pethi3.s**. In the auditory model you can see that file names such as **auseq1.s**, **auseq2.s**, and **auseq3.s**. It is in those files that the modules of the neural network are defined. You can go ahead and directly edit those files to make modifications. Please refer to section [[Setting up a network]] for a detailed explanation of the parameters of a neural network module.
+
+<a name="mac"></a>
+## Can I run the simulations on my Mac?
+The code has been modified to be compatible with the Unix used by Mac OS. So, yes, you can go ahead and rebuild the object files and executables by using the makefiles provided.
