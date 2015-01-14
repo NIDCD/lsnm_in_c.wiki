@@ -42,4 +42,4 @@ Look in the directory **$LSNM/visual/code/postprocessing** (for the visual model
 
 <a name="matlab"></a>
 ### Do I need to have Matlab to run the simulations?
-To run the simulation, you only need to have access to the **GNU CC** compiler, that comes with any standard distribution of Unix/Linux. However, you will need to have Matlab in order to convert output files into simulated neuroimaging output and to plot output files.
+No, you only need to have access to the **GNU CC** compiler, that comes with any standard distribution of Unix/Linux. However, you will need to have Matlab in order to convert output files into simulated neuroimaging output and to plot output files.
