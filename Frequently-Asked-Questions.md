@@ -45,6 +45,6 @@ Look in the directory **$LSNM/visual/code/postprocessing** (for the visual model
 ### Do I need to have Matlab to run the simulations?
 No, you only need to have access to the **GNU CC** compiler, that comes with any standard distribution of Unix/Linux. However, you do need to have Matlab in order to convert output files into simulated neuroimaging output and to plot output files.
 
-<a name"new"></a>
+<a name="new"></a>
 ### Can I build my own neural network models using LSNM?
 Yes. Even though two models are provided in the repository, auditory and visual models, you can create a new model from scratch or modify the existing ones by using the source code provided and makefiles provided in **$LSNM/code**.
