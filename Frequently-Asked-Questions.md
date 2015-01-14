@@ -6,6 +6,7 @@
 * [Can I run the simulations on my PC?](#pc)
 * [I have successfully performed a delayed match-to-sample simulation using LSNM and I am able to see the raw output files; however, I don't see a file anywhere that indicates the number of matches or mismatches found. Why is this?](#matches)
 * [How can I convert the raw output files into simulated PET or fMRI BOLD signal?](#petbold)
+* [Do I need to have Matlab to run the simulations?](#matlab)
 
 <a name="weights"></a>
 ### How do I change the connecting weights among simulated brain regions?
@@ -38,3 +39,7 @@ We have not written code to determine the number of matches or mismatches found 
 <a name="petbold"></a>
 ### How can I convert the raw output files into simulated PET or fMRI BOLD signal?
 Look in the directory **$LSNM/visual/code/postprocessing** (for the visual model) or **$LSNM/auditory/code/postprocessing** (for the auditory model), where you will find a number of matlab scripts that convert the simulated neural responses found in the output files into PET or fMRI BOLD signal.
+
+<a name="matlab"></a>
+### Do I need to have Matlab to run the simulations?
+To run the simulation, you only need to have access to the **GNU CC** compiler, that comes with any standard distribution of Unix/Linux. However, you will need to have Matlab in order to convert output files into simulated neuroimaging output and to plot output files.
