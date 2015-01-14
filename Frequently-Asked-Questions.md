@@ -2,6 +2,7 @@
 * [Where is the output of my simulations?](#output)
 * [How do I add/remove brain regions from my neural network?](#regions)
 * [Can I run the simulations on my Mac?](#mac)
+* [Why is the batch script unable to find input files it needs to run a simulation?](#unabletofind)
 
 <a name="weights"></a>
 ### How do I change the connecting weights among simulated brain regions?
@@ -18,3 +19,7 @@ The brain regions that are part of a neural network are defined in the input fil
 <a name="mac"></a>
 ## Can I run the simulations on my Mac?
 The code has been modified to be compatible with the Unix used by Mac OS. So, yes, you can go ahead and rebuild the object files and executables by using the makefiles provided.
+
+<a name="unabletofind"></a>
+## Why is the batch script unable to find input files it needs to run a simulation?
+You might have forgotten to set the environment variable **$LSNM$$, which tells LSNM where in your home directory the software is located. Please find a detailed explanation of how to setup the environment variable **$LSNM** in [[Setting up]].
