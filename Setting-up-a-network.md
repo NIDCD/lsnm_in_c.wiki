@@ -66,7 +66,7 @@ where NodeSet is a set of nodes that can be called a module. Initially, there is
 
 Note: only the relevant functions are defined below.
 
-The structure of a module in the network (Pointer values are located at the right and non-pointer values are located at the left) is shown below:
+The structure of a module in the network (Pointer values are located at the right and non-pointer values are located at the left) is shown below (please note that some of the pointers are actually pointing to 'methods' in the object-oriented-programming sense:
 
 [[Images/nodeSet.jpg]]
 
@@ -80,17 +80,17 @@ The structure of a module in the network (Pointer values are located at the righ
 
 * Vars
 
-* InitSet
+* InitSet: Points to method 'InitSet'
 
-* OutputRule
+* OutputRule: Points to method 'OutputRule'
 
-* InputRule
+* InputRule: Points to method 'InputRule'
 
-* ActRule
+* ActRule: Points to method 'ActRule'
 
-* Update
+* Update: Points to method 'Update'
 
-* LearnRule
+* LearnRule: Points to method 'Learnrule'
 
 * Node: Points to the first of the actual nodes of the current structure
 
