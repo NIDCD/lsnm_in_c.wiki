@@ -92,7 +92,7 @@ The structure of a module in the network (Pointer values are located at the righ
 
 * LearnRule: Points to method 'Learnrule'
 
-* Node: Points to the first of the actual nodes of the current structure
+* Node: Points a dynamic vector of nodes 
 
 The non-pointer values that make up this structure are as follows:
 
