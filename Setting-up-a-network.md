@@ -64,7 +64,7 @@ illustrated below:
 
 where NodeSet is a set of nodes that can be called a module. Initially, there is reserved space for up to max number of modules. Every module has its properties plus a pointer to the actual array of nodes that compose that structure. This nodes are of type NodeStruct and can be of different lengths (although in the current models this number is the same for all modules). Each node of the module contains its own specification plus pointers to the weights to which is connected, thereby affecting other nodes in any location of the network. WeightStruct is the data structure for a connection weight between two modules. Every connection weight contains its own set of specifications plus a pointer to the node to which it affects. 
 
-Note: only the relevant functions are defined below.
+Note: only functions that are relevant to visual and auditory delayed match-to-sample simulations are defined below.
 
 The structure of a module in the network (Pointer values are located at the right and non-pointer values are located at the left) is shown below (please note that some of the pointers are actually pointing to 'methods' in the object-oriented-programming sense:
 
