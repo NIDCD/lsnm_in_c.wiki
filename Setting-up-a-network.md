@@ -1,4 +1,4 @@
-# Definition of a network
+****# Definition of a network
 
 As mentioned in [[Basic commands]], **\<au*.s\>** files should include a definition of each node in the neural network to be simulated. Below we explain in more detail how individual nodes are defined, as well as describe the computational data structures that are behind a node and a connecting weight in an LSNM network.
 
@@ -225,4 +225,4 @@ option allows to specify that random weights will be generated. The _A_ option a
 The expressions _I(1 81)_, _O(1 81)_, and _F(1 3)_ specify the input set size, output set size, and fanout size, respectively. The three groups of number in the second row of the weights file indicates each of the weights used for each of the connections. In the above example, a fanout size of 1 to 3 was specified, which means that each unit of MGNs will be connected to 3 units in EAid. The connections from the MGN module will made from the current unit to the corresponding unit in the EAid module and to the 2 nearest neighbors of that unit. The weights of those connections are the numbers in the second row of the file. Accordingly, _0.05:0.003_ specifies that the first of those weights will equal _0.05 +- 0.003_. The second weight, _0.10:0.002_, represents a connection weight of _0.10 +- 0.002_. The third weight,
 _0.00:0.002_, represents connection weights of _0.00 to 0.002_. The small variations around the specified weight values are made by addition of bounded random noise.
 
-Finally, note that the only way to specify whether a module in the network is inhibitory, is by setting its connecting weights to other modules to negative values.
+Finally, note that **the only way to specify whether a module in the network is inhibitory, is by setting its connecting weights to other modules to negative values**.
