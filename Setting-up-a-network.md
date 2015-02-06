@@ -1,4 +1,4 @@
-****# Definition of a network
+# Definition of a network
 
 As mentioned in [[Basic commands]], **\<au*.s\>** files should include a definition of each node in the neural network to be simulated. Below we explain in more detail how individual nodes are defined, as well as describe the computational data structures that are behind a node and a connecting weight in an LSNM network.
 
