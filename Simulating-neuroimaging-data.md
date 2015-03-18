@@ -1,0 +1,1 @@
+It is possible to extract data from the LSNM simulations and transform it into simulated neuroimaging data.
