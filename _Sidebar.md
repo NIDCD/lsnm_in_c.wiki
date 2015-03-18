@@ -15,7 +15,7 @@
 * [[Setting up a network]]
 * [[Simulating a multi-trial, multi-subject visual experiment]]
 * [[Simulating a multi-trial, multi-subject auditory experiment]]
-* [[Simulating neuroimaging (PET, fMRI, MEG)]]
+* [[Simulating neuroimaging]]
 * [[Frequently Asked Questions]]
 
 **Tutorials**
