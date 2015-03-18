@@ -1,1 +1,1 @@
-It is possible to extract data from the LSNM simulations and transform it into simulated neuroimaging data.
+It is possible to extract data from the LSNM simulations and transform it into simulated neuroimaging data. For that purpose, LSNM keeps track of the synaptic activity at each unit of a model. Keeping track of synaptic activity at each unit means keeping track of the sum of inhibitory and the sum of excitatory inputs to each individual units at each simulated time step.
